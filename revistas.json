@@ -1,0 +1,15 @@
+[
+ {
+  "numero": 1,
+  "mes": {
+   "es": "Enero de 2027",
+   "en": "January 2027"
+  },
+  "dek": {
+   "es": "SIMOF con Naty Abascal, La Scala y Netrebko en el Maestranza, el Arsenal en La Cartuja y la naranja que nadie se come. 24 páginas.",
+   "en": "Flamenco fashion week, La Scala and Netrebko at the Maestranza, Arsenal in town and the orange nobody eats. 24 pages."
+  },
+  "pdf": "revista/2027-01.pdf",
+  "portada": "revista/2027-01.jpg"
+ }
+]

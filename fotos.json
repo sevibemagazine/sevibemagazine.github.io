@@ -1,0 +1,299 @@
+{
+ "navidad-plaza-san-francisco": {
+  "src": "photos/navidad-plaza-san-francisco.jpg",
+  "alt": {
+   "es": "Árbol de luces doradas y ángeles iluminados junto al Ayuntamiento, de noche",
+   "en": "A golden tree of lights and glowing angels beside City Hall at night"
+  },
+  "caption": {
+   "es": "La plaza de San Francisco en la Navidad de 2019. Foto de archivo",
+   "en": "Plaza de San Francisco at Christmas 2019. File photo"
+  },
+  "author": "CarlosVdeHabsburgo",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Bombos_de_loter%C3%ADa.jpg",
+  "pos": "40% 70%",
+  "secciones": [
+   "cultura",
+   "sociedad"
+  ]
+ },
+ "chuleton-brasa": {
+  "src": "photos/chuleton-brasa.jpg",
+  "alt": {
+   "es": "Chuletón a la brasa con sal gruesa y patatas",
+   "en": "Grilled beef chop with coarse salt and chips"
+  },
+  "caption": {
+   "es": "Chuletón a la brasa. Imagen ilustrativa: no es un plato de OTTO",
+   "en": "Grilled beef chop. Illustrative image, not a dish from OTTO"
+  },
+  "author": "Makoki20",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Chulet%C3%B3n_a_la_brasa.jpg",
+  "pos": "50% 45%",
+  "secciones": [
+   "gastronomia"
+  ]
+ },
+ "ayuntamiento": {
+  "src": "photos/ayuntamiento.jpg",
+  "alt": {
+   "es": "Fachada plateresca del Ayuntamiento de Sevilla con coches de caballos",
+   "en": "The carved façade of Seville City Hall with horse carriages"
+  },
+  "caption": {
+   "es": "El Ayuntamiento de Sevilla, en la plaza de San Francisco. Foto de archivo",
+   "en": "Seville City Hall, in Plaza de San Francisco. File photo"
+  },
+  "author": "Anual",
+  "license": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Ayuntamiento_de_Sevilla_001.jpg",
+  "pos": "40% 60%",
+  "secciones": [
+   "sociedad"
+  ]
+ },
+ "betis-sevilla-cartuja": {
+  "src": "photos/betis-sevilla-cartuja.jpg",
+  "alt": {
+   "es": "Grada llena durante un partido nocturno en La Cartuja",
+   "en": "A packed stand during a night match at La Cartuja"
+  },
+  "caption": {
+   "es": "Un Betis-Sevilla en el estadio de La Cartuja. Foto de archivo",
+   "en": "A Betis v Sevilla match at La Cartuja stadium. File photo"
+  },
+  "author": "LuisMora4B",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:La_Cartuja_(Betis_vs_Sevilla).jpg",
+  "pos": "50% 75%",
+  "secciones": [
+   "sport",
+   "sociedad"
+  ]
+ },
+ "giralda-noche": {
+  "src": "photos/giralda-noche.jpg",
+  "alt": {
+   "es": "La Giralda y la Catedral iluminadas de noche",
+   "en": "The Giralda and the Cathedral lit up at night"
+  },
+  "caption": {
+   "es": "La Giralda y la Catedral, de noche. Foto de archivo",
+   "en": "The Giralda and the Cathedral at night. File photo"
+  },
+  "author": "Hispalois",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Giralda_y_Catedral_de_noche.jpg",
+  "pos": "25% 40%",
+  "secciones": [
+   "cultura",
+   "lifestyle"
+  ]
+ },
+ "flamenco-plaza-espana": {
+  "src": "photos/flamenco-plaza-espana.jpg",
+  "alt": {
+   "es": "Bailaora con mantón rojo, guitarrista y público en la Plaza de España",
+   "en": "Flamenco dancer in a red shawl with a guitarist and a crowd in Plaza de España"
+  },
+  "caption": {
+   "es": "Flamenco en la Plaza de España. Foto de archivo",
+   "en": "Flamenco in Plaza de España. File photo"
+  },
+  "author": "Fresandia",
+  "license": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Bailaora_at_the_Plaza_de_Espa%C3%B1a_in_Seville.jpg",
+  "pos": "50% 85%",
+  "secciones": [
+   "cultura",
+   "moda"
+  ]
+ },
+ "puente-triana-noche": {
+  "src": "photos/puente-triana-noche.jpg",
+  "alt": {
+   "es": "El puente de Triana iluminado sobre el Guadalquivir",
+   "en": "Triana bridge lit up over the Guadalquivir"
+  },
+  "caption": {
+   "es": "El puente de Triana, de noche. Foto de archivo",
+   "en": "Triana bridge at night. File photo"
+  },
+  "author": "Francisco Jesús Ayus… (Panoramio)",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Puente_Triana,_Noche_-_panoramio.jpg",
+  "pos": "35% 60%",
+  "secciones": [
+   "cultura",
+   "lifestyle"
+  ]
+ },
+ "azulejo-triana": {
+  "src": "photos/azulejo-triana.jpg",
+  "alt": {
+   "es": "Azulejos amarillos de Triana",
+   "en": "Yellow tiles from Triana"
+  },
+  "caption": {
+   "es": "Azulejos del Centro Cerámica Triana. Imagen ilustrativa",
+   "en": "Tiles from the Centro Cerámica Triana. Illustrative image"
+  },
+  "author": "Anual",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Azulejos_para_z%C3%B3calo_centro_cer%C3%A1mica_triana_2018001.jpg",
+  "pos": "50% 50%",
+  "secciones": [
+   "cultura",
+   "gastronomia"
+  ]
+ },
+ "alicatado-alcazar": {
+  "src": "photos/alicatado-alcazar.jpg",
+  "alt": {
+   "es": "Alicatado del Real Alcázar",
+   "en": "Tile mosaic from the Real Alcázar"
+  },
+  "caption": {
+   "es": "Alicatado del Salón de Embajadores, Real Alcázar",
+   "en": "Tile mosaic, Hall of Ambassadors, Real Alcázar"
+  },
+  "author": "Jl FilpoC",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Alicatado_en_el_Sal%C3%B3n_de_Embajadores,_Real_Alc%C3%A1zar_de_Sevilla.jpg",
+  "pos": "50% 50%",
+  "secciones": [
+   "cultura"
+  ]
+ },
+ "bailaora-lunares": {
+  "src": "photos/bailaora-lunares.jpg",
+  "alt": {
+   "es": "Bailaora con bata de cola de lunares y mantón al vuelo",
+   "en": "Flamenco dancer in a polka-dot train dress, shawl in flight"
+  },
+  "caption": {
+   "es": "Bata de cola, lunares y mantón, en un espectáculo en Sevilla. Foto de archivo",
+   "en": "Train dress, polka dots and shawl at a show in Seville. File photo"
+  },
+  "author": "Schnobby",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Flamenca_001.jpg",
+  "pos": "48% 40%",
+  "secciones": [
+   "moda",
+   "cultura"
+  ]
+ },
+ "azoteas-setas": {
+  "src": "photos/azoteas-setas.jpg",
+  "alt": {
+   "es": "Azoteas de Sevilla y la Giralda al atardecer, vistas desde las Setas",
+   "en": "Seville rooftops and the Giralda at sunset, seen from the Setas"
+  },
+  "caption": {
+   "es": "Atardecer sobre las azoteas, desde las Setas. Foto de archivo",
+   "en": "Sunset over the rooftops, from the Setas. File photo"
+  },
+  "author": "Andreas Jaffke",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Seville,_From_the_rooftop_of_Setas_de_Sevilla.jpg",
+  "pos": "40% 45%",
+  "secciones": [
+   "lifestyle"
+  ]
+ },
+ "cabalgata-ateneo": {
+  "src": "photos/cabalgata-ateneo.jpg",
+  "alt": {
+   "es": "Carroza de la Cabalgata entre una multitud con los brazos en alto",
+   "en": "A parade float surrounded by a crowd with raised arms"
+  },
+  "caption": {
+   "es": "La Cabalgata de Reyes Magos de 2013. Foto de archivo",
+   "en": "The Three Kings parade in 2013. File photo"
+  },
+  "author": "Ateneo de Sevilla",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cabalgata_de_Reyes_Magos_2013.jpg",
+  "pos": "70% 70%",
+  "secciones": [
+   "sociedad"
+  ]
+ },
+ "flamenco-palacio-andaluz": {
+  "src": "photos/flamenco-palacio-andaluz.jpg",
+  "alt": {
+   "es": "Pareja de baile flamenco sobre un escenario rojo",
+   "en": "A flamenco couple on a red-lit stage"
+  },
+  "caption": {
+   "es": "Flamenco en el Palacio Andaluz, 2015. Foto de archivo",
+   "en": "Flamenco at El Palacio Andaluz, 2015. File photo"
+  },
+  "author": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Flamenco_en_el_Palacio_Andaluz,_Sevilla,_Espa%C3%B1a,_2015-12-06,_DD_16.JPG",
+  "pos": "50% 40%",
+  "secciones": [
+   "cultura",
+   "moda"
+  ]
+ },
+ "roscon-corona": {
+  "src": "photos/roscon-corona.jpg",
+  "alt": {
+   "es": "Un roscón de Reyes con fruta escarchada y su corona de cartón",
+   "en": "A Three Kings cake with candied fruit and its cardboard crown"
+  },
+  "caption": {
+   "es": "Roscón de Reyes con su corona. Imagen ilustrativa",
+   "en": "Three Kings cake with its crown. Illustrative image"
+  },
+  "author": "Александр Батраков",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Roscon_de_Reyes.jpg",
+  "pos": "47% 50%",
+  "secciones": [
+   "gastronomia"
+  ]
+ },
+ "naranjas-calle": {
+  "src": "photos/naranjas-calle.jpg",
+  "alt": {
+   "es": "Decenas de naranjas amargas caídas sobre la acera de una calle de Sevilla",
+   "en": "Dozens of bitter oranges fallen on a Seville pavement"
+  },
+  "caption": {
+   "es": "Naranjas en el suelo de una calle de Sevilla, 2012. Foto de archivo",
+   "en": "Oranges on a street in Seville, 2012. File photo"
+  },
+  "author": "Javier Leiva",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Naranjas_maduras_en_la_calle.jpg",
+  "pos": "50% 70%",
+  "secciones": [
+   "gastronomia",
+   "sociedad"
+  ]
+ },
+ "teatro-maestranza": {
+  "src": "photos/teatro-maestranza.jpg",
+  "alt": {
+   "es": "Fachada del Teatro de la Maestranza entre árboles",
+   "en": "Façade of the Teatro de la Maestranza between trees"
+  },
+  "caption": {
+   "es": "El Teatro de la Maestranza, 2010. Foto de archivo",
+   "en": "Teatro de la Maestranza, 2010. File photo"
+  },
+  "author": "Anual",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Teatro_maestranza_2010_002.jpg",
+  "pos": "50% 60%",
+  "secciones": [
+   "cultura"
+  ]
+ }
+}
