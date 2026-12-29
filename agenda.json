@@ -1,18 +1,6 @@
 [
  {
   "date": "2026-12-28",
-  "name": {
-   "es": "Duck Pond, de Circa",
-   "en": "Duck Pond, by Circa"
-  },
-  "info": {
-   "es": "Teatro de la Maestranza, 20:00. Última función. Desde 8 €",
-   "en": "Teatro de la Maestranza, 8pm. Last night. From €8"
-  },
-  "url": "https://teatrodelamaestranza.koobin.events/es/circa-duck-pond"
- },
- {
-  "date": "2026-12-28",
   "end": "2027-01-04",
   "name": {
    "es": "Los Reyes del Real Alcázar",
@@ -170,5 +158,17 @@
    "en": "Flamenco at the Teatro Lope de Vega, 7pm"
   },
   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/programacion-teatro-lope-de-vega-de-sevilla"
+ },
+ {
+  "end": "2027-01-31",
+  "name": {
+   "es": "Luminiscence",
+   "en": "Luminiscence"
+  },
+  "info": {
+   "es": "San Jacinto, Triana. 19:00 en inglés, 20:45 en español. Otra agenda lo da solo hasta el 30 de diciembre: confirma",
+   "en": "San Jacinto, Triana. 7pm in English, 8.45pm in Spanish. Another listing ends it on 30 December: check"
+  },
+  "url": "https://visitasevilla.es/evento/luminiscence-iglesia-san-jacinto/"
  }
 ]

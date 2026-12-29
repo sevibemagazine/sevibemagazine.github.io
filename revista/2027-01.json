@@ -1,0 +1,557 @@
+{
+ "numero": 1,
+ "mes": "Enero de 2027",
+ "fecha": "2027-01",
+ "paginas": [
+  {
+   "tipo": "portada",
+   "photo": "bailaora-lunares",
+   "pos": "45% 0%",
+   "title": "Enero se lleva con volantes",
+   "dek": "Naty Abascal amadrina la semana en que Sevilla decide cómo se vestirá en abril.",
+   "lines": [
+    "El 20 de enero: La Scala o el Arsenal",
+    "La naranja que nadie se come",
+    "31 días, un calendario"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "label": "Carta de la redacción",
+   "title": "Empezamos por enero",
+   "photo": "giralda-noche",
+   "h": 112,
+   "body": [
+    "Enero tiene mala prensa. Es el mes de la cuesta, de la báscula y de los propósitos que duran lo que un roscón. En Sevilla, además, es el mes que nadie enseña: las postales son de abril, y los folletos, de azahar.",
+    "Por eso empezamos aquí. En enero la luz entra baja y pinta las fachadas de miel. Los naranjos están cargados. Se encuentra sitio en la barra. Y la ciudad, que en verano se esconde, sale a la calle con abrigo y ganas de hablar.",
+    "Este es el número uno de Sevibe, una revista mensual sobre Sevilla hecha para quien vive aquí y para quien viene. La idea es sencilla: contar lo mejor del mes antes de que pase, con tiempo para sacar entradas, reservar mesa o llamar a quien haga falta.",
+    "No somos una guía ni un tablón de anuncios. Preferimos una historia bien contada a veinte planes sueltos, aunque los planes también están: el calendario de las páginas 4 y 5 es para doblarlo y llevarlo encima.",
+    "Dos promesas. No fingiremos haber estado donde no hemos estado, y cuando no sepamos un precio o una hora, lo diremos. Lo demás es Sevilla, que se defiende sola."
+   ]
+  },
+  {
+   "tipo": "sumario",
+   "title": "En este número"
+  },
+  {
+   "tipo": "calendario",
+   "label": "El mes, día a día",
+   "title": "Enero, primera mitad",
+   "items": [
+    [
+     "1",
+     "VIE",
+     "Año Nuevo",
+     "Churros al amanecer y calles vacías hasta mediodía"
+    ],
+    [
+     "3",
+     "DOM",
+     "Concierto de Año Nuevo de la ROSS",
+     "Teatro de la Maestranza, 19:00. También el 4, a las 20:00"
+    ],
+    [
+     "4",
+     "LUN",
+     "Heraldo Real",
+     "Pide las llaves de la ciudad en el centro"
+    ],
+    [
+     "4",
+     "LUN",
+     "Real Betis – Alavés",
+     "La Cartuja, 21:00"
+    ],
+    [
+     "5",
+     "MAR",
+     "Cabalgata de Reyes",
+     "Sale a las 16:00 del Casino de la Exposición"
+    ],
+    [
+     "8",
+     "VIE",
+     "Seis personajes en busca de autor",
+     "Teatro Lope de Vega, 20:00. Hasta el día 10"
+    ],
+    [
+     "9",
+     "SÁB",
+     "La bayadère",
+     "Ballet Nacional de Ucrania. Maestranza, 20:00. Hasta el 12"
+    ],
+    [
+     "9",
+     "SÁB",
+     "Erotika, de Accademia del Piacere",
+     "Espacio Turina, 20:00"
+    ],
+    [
+     "10",
+     "DOM",
+     "KINPAKU, arte japonés sobre oro",
+     "Último día. Espacio Santa Clara, hasta las 14:00. Gratis"
+    ],
+    [
+     "11",
+     "LUN",
+     "Sevilla FC – Celta",
+     "Ramón Sánchez-Pizjuán, 21:00"
+    ],
+    [
+     "14",
+     "JUE",
+     "Empieza SIMOF",
+     "FIBES, hasta el domingo 17"
+    ]
+   ],
+   "sumario": "El calendario de enero"
+  },
+  {
+   "tipo": "calendario",
+   "label": "El mes, día a día",
+   "title": "Enero, segunda mitad",
+   "items": [
+    [
+     "14",
+     "JUE",
+     "Las cuatro estaciones, con la ROSS",
+     "Teatro de la Maestranza, 20:00. También el 15"
+    ],
+    [
+     "15",
+     "VIE",
+     "Cuarteto Casals",
+     "Espacio Turina, 20:00"
+    ],
+    [
+     "16",
+     "SÁB",
+     "La desconquista, de Ron Lalá",
+     "Teatro Lope de Vega, 20:00. El 17, a las 19:00"
+    ],
+    [
+     "20",
+     "MIÉ",
+     "Filarmonica della Scala",
+     "Riccardo Chailly y Gautier Capuçon. Maestranza, 20:00"
+    ],
+    [
+     "20",
+     "MIÉ",
+     "Real Betis – Arsenal",
+     "Champions League. La Cartuja, 21:00"
+    ],
+    [
+     "23",
+     "SÁB",
+     "Salvador Sobral",
+     "Teatro de la Maestranza, 20:00"
+    ],
+    [
+     "23",
+     "SÁB",
+     "Esencia, con Juan Echanove",
+     "Teatro Lope de Vega, 20:00. El 24, a las 19:00"
+    ],
+    [
+     "27",
+     "MIÉ",
+     "Anna Netrebko",
+     "Gala lírica con la ROSS. Maestranza, 20:00"
+    ],
+    [
+     "28",
+     "JUE",
+     "The Book of Mormon",
+     "El musical. Cartuja Center, hasta el 31"
+    ],
+    [
+     "29",
+     "VIE",
+     "Zappa, por la ROSS y Daahoud Salim",
+     "Teatro Central. También el 30"
+    ],
+    [
+     "31",
+     "DOM",
+     "El Pele y Diego Amador",
+     "Flamenco. Teatro Lope de Vega, 19:00"
+    ]
+   ]
+  },
+  {
+   "tipo": "apertura",
+   "cat": "moda",
+   "photo": "flamenco-palacio-andaluz",
+   "title": "Un traje que caduca",
+   "dek": "El vestido más tradicional de Sevilla cambia cada temporada. Del 14 al 17 de enero, en FIBES, se decide cómo será el próximo.",
+   "sumario": "Un traje que caduca: SIMOF, por dentro"
+  },
+  {
+   "tipo": "texto",
+   "cat": "moda",
+   "title": "Cuatro días para decidir abril",
+   "body": [
+    "Hay un traje que pesa, aprieta y no perdona un kilo, y aun así cada primavera vuelve a salir del armario con la seguridad de quien sabe que le queda bien. El de flamenca tiene una rareza que lo separa de casi cualquier otro vestido tradicional: caduca. El talle sube o baja, el volante engorda o se afina, y en la Feria se nota quién estrena.",
+    "Ese calendario secreto empieza en enero. La Semana Internacional de la Moda Flamenca, SIMOF, cumple 32 ediciones y se adelanta en las fechas: del jueves 14 al domingo 17. En cuatro días pasarán por la pasarela 1.625 diseños. Quien cosa, venda o piense estrenar estará mirando.",
+    "## La madrina",
+    "La madrina de honor es Naty Abascal, sevillana, que en los sesenta viajó a Nueva York con Elio Berhanyer y acabó siendo musa de Valentino, Armani y Oscar de la Renta. Tiene sentido: pocas personas han llevado tan lejos la idea de que la elegancia de aquí no necesita traducción.",
+    "## Lo que viene",
+    "Las pistas para 2027 van en dos direcciones. Por un lado, la tierra: arena, camel, teja y verdes apagados. Por otro, el ácido: menta, lima, azul cielo, naranja. El talle sube, la falda gana vuelo y aparecen conjuntos de blusa y falda, con encaje y transparencias, para quien quiera bailar sin pedir ayuda para sentarse.",
+    "El lunar sigue mandando, ahora mezclado: pequeño e irregular junto a otro enorme, o en dos colores. Las mangas se acortan por encima del codo o se inflan en forma de farol y de clavel. Y el mantón deja de ir donde siempre.",
+    "## Los nombres",
+    "Estarán Pilar Vera, Aurora Gaviño, Ana Morón, Sara de Benítez, Juan Boleco o Agus Dorado, y debuta La Parrala. El lema de este año, Talento que hace historia, juega con el centenario de la Generación del 27. El riesgo suele estar en otro sitio: el certamen de jóvenes diseñadores, que también va por la edición 32."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "cat": "moda",
+   "title": "Ir sin saber de moda",
+   "body": [
+    "No hace falta tener caseta ni distinguir un volante canastero de uno al bies. SIMOF es una feria abierta: hay 104 puestos con telas, zapatos, flores y pendientes, y es ahí, más que en la pasarela, donde se entiende cuánta gente vive de este traje.",
+    "## La tarde",
+    "De 16:30 a 21:00 hay tardeo, con música, incluido en la entrada. Es la mejor hora para una primera visita: se ve un desfile, se da una vuelta por los puestos y se acaba escuchando a alguien cantar.",
+    "## El sábado, Murcia",
+    "La ciudad invitada es Murcia, que protagoniza la jornada del sábado 16 con diseños inspirados en el traje huertano y baile regional. Es un buen recordatorio de que los volantes no son propiedad exclusiva de nadie.",
+    "## Cantillana",
+    "Este año el salón distingue a Cantillana, el pueblo de los mantones, como Tierra de Herencia Flamenca. En la página siguiente contamos por qué.",
+    "## Fuera de FIBES",
+    "El hotel Only YOU acoge del 13 al 25 de enero una exposición con once trajes, El traje de flamenca: vestir la identidad. Si solo tienes una hora, es la versión corta."
+   ],
+   "facts": {
+    "title": "SIMOF 2027",
+    "rows": [
+     [
+      "Cuándo",
+      "Del 14 al 17 de enero"
+     ],
+     [
+      "Dónde",
+      "FIBES, Sevilla Este"
+     ],
+     [
+      "En cifras",
+      "48 desfiles, 1.625 diseños, más de 120 firmas"
+     ],
+     [
+      "Tardeo",
+      "De 16:30 a 21:00, incluido en la entrada"
+     ],
+     [
+      "Entradas",
+      "simof.es y taquilla. No hemos encontrado los precios publicados"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "texto",
+   "cat": "moda",
+   "title": "Cuatro esquinas y mucha calma",
+   "photo": "flamenco-plaza-espana",
+   "h": 88,
+   "sumario": "El mantón que no es de Manila",
+   "body": [
+    "Pocas prendas mienten tanto con el nombre. El mantón de Manila cogió fama en un puerto filipino, donde cuenta la historia que lo conocieron los comerciantes españoles en el siglo XVI, y acabó siendo tan de aquí que cuesta imaginar una boda de abril sin uno.",
+    "Al llegar no era una joya. Un artículo de la Universidad Pablo de Olavide recuerda que fue prenda de diario y que la popularizaron las tabaqueras. Luego Sevilla lo corrigió a su gusto: flores andaluzas en vez de motivos orientales, y flecos, que son los que hacen el trabajo cuando alguien levanta un brazo.",
+    "## Dónde se borda",
+    "En Cantillana, Carrión de los Céspedes, Villamanrique y la propia Sevilla. En noviembre, siete talleres desfilaron juntos en la Fundación Cajasol: Ángeles Espinar, Coronado MyB, Fátima Peña, Mercedes Campos, Pepa Loma, Manuela Romero y Juan Foronda. Los reunió la Diputación con su marca Sevilla, hecha a mano, que habla de relevo generacional. Es la palabra delicada: esto se aprende al lado de alguien, y despacio.",
+    "## Cómo llevarlo",
+    "Nuestra opinión, y es solo eso: cuanto más mantón, menos vestido. Sobre negro liso no necesita ayuda. Y antes de comprar, pregunta dónde se ha bordado y si se ha hecho a mano, dos cosas distintas que a menudo se responden juntas."
+   ]
+  },
+  {
+   "tipo": "apertura",
+   "cat": "cultura",
+   "photo": "teatro-maestranza",
+   "pos": "50% 60%",
+   "title": "La Scala, a orillas del río",
+   "dek": "Milán, Kiev y una de las sopranos más famosas del mundo pasan por el mismo escenario en dieciocho días.",
+   "sumario": "La Scala, a orillas del río"
+  },
+  {
+   "tipo": "texto",
+   "cat": "cultura",
+   "title": "El teatro que empieza el año corriendo",
+   "body": [
+    "Hay ciudades que tardan en arrancar después de Reyes. El Teatro de la Maestranza, no. Entre el 9 y el 27 de enero recibe a un ballet nacional, a una de las grandes orquestas italianas y a Anna Netrebko. La temporada, la del 35 aniversario, se llama Amor en vivo, y enero parece dispuesto a tomárselo al pie de la letra.",
+    "## Del 9 al 12: Kiev",
+    "El Ballet Nacional de Ucrania trae La bayadère, con la Sinfónica de Sevilla en el foso. Es la historia de una bailarina de templo, un guerrero y una promesa rota, y uno de los títulos más clásicos del repertorio. La compañía estaba de gira por Francia cuando empezó la invasión, en febrero de 2022. Cuatro funciones; la del domingo 10 es a las 19:00.",
+    "## El 20: Milán",
+    "Riccardo Chailly dirige a la Filarmonica della Scala en un programa de dos mitades muy distintas. Primero, el segundo concierto para violonchelo de Shostakóvich, con Gautier Capuçon: música escrita a los sesenta años por alguien que ya había visto demasiado. Después, la Sinfonía del Nuevo Mundo de Dvořák, que es justo lo contrario.",
+    "## El 27: Netrebko",
+    "La soprano vuelve a Sevilla después de su recital de febrero de 2025, ahora con el tenor Brian Jagde, el barítono George Petean y la Sinfónica dirigida por Marco Armiliato. Habrá arias, dúos y tríos de Verdi, Puccini, Giordano, Cilea y Leoncavallo. Traducido: amores que acaban mal, cantados muy bien.",
+    "## Y el 23, más bajito",
+    "Entre unos y otros, Salvador Sobral presenta A flor do recomeço. No tiene orquesta de ópera ni falta que le hace."
+   ],
+   "facts": {
+    "title": "Teatro de la Maestranza",
+    "rows": [
+     [
+      "La bayadère",
+      "9, 11 y 12, 20:00; 10, 19:00"
+     ],
+     [
+      "Filarmonica della Scala",
+      "Miércoles 20, 20:00"
+     ],
+     [
+      "Salvador Sobral",
+      "Sábado 23, 20:00"
+     ],
+     [
+      "Anna Netrebko",
+      "Miércoles 27, 20:00. Desde 50 €"
+     ],
+     [
+      "Dónde",
+      "Paseo de Cristóbal Colón, 22"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "texto",
+   "cat": "cultura",
+   "title": "Quinientos años de una boda",
+   "photo": "alicatado-alcazar",
+   "h": 92,
+   "sumario": "Quinientos años de una boda",
+   "body": [
+    "Hay invitados que no saben irse de una boda. Sevilla lleva quinientos años en esta. En 1526, Carlos V se casó aquí con Isabel de Portugal, y la ciudad se convirtió por un tiempo en el centro del mundo.",
+    "El aniversario terminó con 2026, pero deja cosas que se pueden visitar. El Alcázar ha puesto una placa en el Salón del Techo de Carlos V, ha restaurado el cenador que lleva su nombre y ha reeditado La Boda del Emperador, el estudio de Juan de Mata Carriazo sobre aquel enlace.",
+    "## Enero es el mes",
+    "El 2, el 3 y el 4 hay música en directo para familias en el Apeadero, de 11:00 a 14:00. Después se acaban las fiestas y el palacio recupera algo que en primavera no tiene: silencio.",
+    "## Mira la pared",
+    "Un consejo para cuando entres: baja la vista del techo. La imagen de esta página es un alicatado del Salón de Embajadores, hecho de piezas pequeñas encajadas una a una. Las bodas pasan; la paciencia se queda en la pared."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "cat": "cultura",
+   "title": "Cinco noches lejos del centro de atención",
+   "photo": "puente-triana-noche",
+   "h": 80,
+   "sumario": "Cinco noches con menos ruido",
+   "body": [
+    "No todo enero cabe en un gran teatro. Estas cinco citas tienen menos cartel y, a menudo, mejores asientos.",
+    "## Música antigua, título moderno",
+    "Accademia del Piacere, el grupo sevillano de Fahmi Alqhai, toca Erotika el sábado 9 en el Espacio Turina, a las 20:00.",
+    "## Cuatro, y no hace falta más",
+    "El Cuarteto Casals, el viernes 15, en la misma sala y a la misma hora.",
+    "## Historia con guasa",
+    "Ron Lalá lleva La desconquista al Lope de Vega el 16, a las 20:00, y el 17, a las 19:00.",
+    "## Zappa, en serio",
+    "La Sinfónica se junta con el quinteto de Daahoud Salim para tocar a Frank Zappa. Teatro Central, 29 y 30.",
+    "## Y para cerrar, flamenco",
+    "El Pele, cantaor de Córdoba, y Diego Amador, músico de las Tres Mil Viviendas, comparten el Lope de Vega el domingo 31, a las 19:00. Es el último domingo del mes y no se nos ocurre mejor manera de gastarlo."
+   ]
+  },
+  {
+   "tipo": "apertura",
+   "cat": "gastronomia",
+   "photo": "naranjas-calle",
+   "pos": "60% 80%",
+   "title": "La naranja que nadie se come",
+   "dek": "Sevilla recoge cada invierno millones de kilos de una fruta que no se puede comer. En Londres la esperan para desayunar.",
+   "sumario": "La naranja que nadie se come"
+  },
+  {
+   "tipo": "texto",
+   "cat": "gastronomia",
+   "title": "Amarga, y a mucha honra",
+   "body": [
+    "Todos los inviernos pasa lo mismo. Alguien que acaba de llegar a Sevilla ve un naranjo cargado, mira a los lados, arranca una naranja, la pela con ilusión y la muerde. Lo que viene después es una de las pocas novatadas que la ciudad gasta sin mover un dedo.",
+    "La naranja de la calle es amarga. No está verde ni se ha estropeado: es así. Se plantó por la sombra, por el azahar y porque un árbol cuyo fruto nadie roba es un árbol tranquilo.",
+    "## Las cuentas",
+    "El invierno pasado el Ayuntamiento contaba más de 52.000 naranjos en la campaña de recogida y preveía retirar cerca de siete millones de kilos entre diciembre y finales de febrero, con más de doscientas personas trabajando. La lluvia retrasó los planes. De esta temporada no hemos encontrado todavía una cifra oficial.",
+    "## El desayuno del rey",
+    "Lo que aquí se barre, en Gran Bretaña se unta. La mermelada inglesa clásica se hace con naranja de Sevilla, y la casa real la recibe desde que Victoria Eugenia de Battenberg se casó con Alfonso XIII, en 1906. En 2026 salieron del Alcázar unos 80 kilos para Carlos III. El palacio tiene 1.053 naranjos, y uno de ellos, junto al Cenador de Carlos V, pasa por ser el más viejo de Europa.",
+    "## Dónde probarla",
+    "No del árbol. Las de la calle han pasado meses respirando tráfico. La manera más bonita es acercarse al monasterio de Santa Paula, donde las monjas venden mermelada de naranja amarga, o pedir un vino de naranja en una barra antigua. Con queso curado, la mermelada gana.",
+    "## Y luego, el azahar",
+    "La campaña tiene prisa por una razón: hay que vaciar el árbol antes de que florezca. Cuando esta revista vaya por su tercer número, la misma calle que hoy está llena de naranjas olerá de otra manera."
+   ],
+   "facts": {
+    "title": "Naranja amarga",
+    "rows": [
+     [
+      "Temporada",
+      "De finales de diciembre a febrero"
+     ],
+     [
+      "Mermelada",
+      "Monasterio de Santa Paula, calle Santa Paula, 11"
+     ],
+     [
+      "Antes de ir",
+      "Confirma el horario de venta: en los conventos manda el rezo"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "texto",
+   "cat": "gastronomia",
+   "title": "El roscón se juzga sin nata",
+   "photo": "roscon-corona",
+   "h": 98,
+   "sumario": "El roscón se juzga sin nata",
+   "body": [
+    "La nata es una gran amiga y una pésima testigo. Tapa una masa seca, disculpa un horno con prisas y hace que todos los roscones parezcan primos. Por eso tiene su lógica que el concurso de Sevilla premie, en la categoría clásica, el roscón sin nada dentro.",
+    "## Quién ha ganado",
+    "Entre 21 obradores, el mejor clásico ha sido el de Inmaculada Casado Carretero, de Volar en la cocina, en Sevilla Este. El mejor creativo, donde sí valen rellenos y ocurrencias, el de Carmelo Moreno, de Factoría Cruzcampo.",
+    "## El otro roscón",
+    "Cada participante llevó dos piezas idénticas: una para el jurado y otra para un comedor social. Es la mejor regla del concurso.",
+    "## Si llegas tarde",
+    "El jurado lo presidió Manu Jara, que también hornea: tiene dulcerías en Pureza, 5, y en Calatrava, 5. Encarga antes del día 4. No hemos podido confirmar los precios, ni si los premiados se venden por encargo."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "cat": "gastronomia",
+   "title": "Carne, leña y Plaza Nueva",
+   "photo": "chuleton-brasa",
+   "h": 98,
+   "sumario": "Carne, leña y Plaza Nueva",
+   "body": [
+    "Lo primero que se ve al entrar es el fuego. OTTO abrió el 18 de diciembre en el número 8 de Plaza Nueva, con mil metros y la parrilla en el centro del comedor. Detrás está Grupo 8, la casa de Nudo Sevilla.",
+    "## Quién cocina",
+    "Manuel de Pablo pasó por la Taberna del Alabardero, Mugaritz y L’Atelier de Joël Robuchon en Londres. Aquí manda la brasa: chuletas con treinta y sesenta días de maduración, steak tartar con tuétano, mollejas, ventresca de corvina y rodaballo.",
+    "## Cómo entrar sin mesa",
+    "La barra no admite reservas y tiene su propia carta corta. La cocina no cierra entre comida y cena, de 13:00 a 23:30: a las cinco y media de la tarde hay más opciones de encontrar hueco. No hemos encontrado precios publicados; pregunta antes de pedir la chuleta grande."
+   ]
+  },
+  {
+   "tipo": "apertura",
+   "cat": "sport",
+   "photo": "betis-sevilla-cartuja",
+   "title": "El 20 de enero no cabe en un día",
+   "dek": "A las ocho, La Scala en el Maestranza. A las nueve, el Arsenal en La Cartuja. Elegir también es Sevilla.",
+   "sumario": "El 20 de enero no cabe en un día"
+  },
+  {
+   "tipo": "texto",
+   "cat": "sport",
+   "title": "Enero, con dos calculadoras",
+   "body": [
+    "El fútbol de enero suele ser un trámite: frío, campos a medio llenar y equipos que piensan en febrero. Este no. El Betis puede jugar nueve partidos en 28 días. El Sevilla, si avanza en la Copa, siete. En los bares van a hacer falta dos televisores y mucha educación.",
+    "## La noche del Arsenal",
+    "El miércoles 20, a las 21:00, el Arsenal visita La Cartuja en la Champions. Una semana después, el Betis cierra la fase de liga en Múnich, contra el Bayern. Es el tipo de enero que se cuenta a los nietos o no se vuelve a mencionar, y todavía no se sabe cuál de los dos.",
+    "## Nervión empieza fuera",
+    "El Sevilla de Luis García Plaza abre el año en Villarreal, el domingo 3. Recibe al Celta el lunes 11, a las 21:00, y cierra el mes en casa con el Athletic, el último fin de semana.",
+    "## Un jueves, dos viajes",
+    "El 7 de enero los dos juegan su octavo de Copa, a partido único y lejos: el Betis en Castellón, a las 19:00, y el Sevilla en Tenerife. Para el segundo hemos encontrado dos horarios distintos, así que compruébalo ese día. La final, el 24 de abril, se juega en La Cartuja. A los dos les pilla cerca.",
+    "## Lo que espera detrás",
+    "El derbi de la segunda vuelta es en febrero, el fin de semana del 7, en casa del Betis. El de la primera acabó 1-1. Y el 21 de febrero se corre el maratón, que pasa por media ciudad: si en enero ves a gente corriendo de noche por el río con cara de sufrir, es por eso."
+   ],
+   "facts": {
+    "title": "En Sevilla, este mes",
+    "rows": [
+     [
+      "Betis – Alavés",
+      "Lunes 4, 21:00. La Cartuja"
+     ],
+     [
+      "Sevilla – Celta",
+      "Lunes 11, 21:00. Sánchez-Pizjuán"
+     ],
+     [
+      "Betis – Deportivo",
+      "Fin de semana del 17, hora por confirmar"
+     ],
+     [
+      "Betis – Arsenal",
+      "Miércoles 20, 21:00. La Cartuja"
+     ],
+     [
+      "Sevilla – Athletic y Betis – Elche",
+      "Fin de semana del 31, por confirmar"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "texto",
+   "cat": "sociedad",
+   "title": "Ser Rey Mago dura una tarde",
+   "photo": "cabalgata-ateneo",
+   "h": 92,
+   "sumario": "Ser Rey Mago dura una tarde",
+   "body": [
+    "Sevilla tiene títulos que no se heredan, y pocos pesan tanto como este. Cada verano, el Ateneo anuncia quién será Melchor, quién Gaspar y quién Baltasar. Desde ese día y hasta enero, el elegido tiene un trabajo que no sale en LinkedIn.",
+    "## Los tres de este año",
+    "Melchor será José Luis Vera Carrillo, promotor inmobiliario. Gaspar, Miguel Ángel Jurado Cejas, fundador de Catering Miguel Ángel, que lleva quince años saliendo como beduino a caballo. Y Baltasar, José Luis López Fernández, El Turronero, que empezó en el puesto de turrones de su familia, en Ubrique.",
+    "## Cómo se vive",
+    "El martes 5, a las cuatro de la tarde, la Cabalgata sale del Casino de la Exposición y recorre el centro, la Macarena, Triana y Los Remedios. Es gratis. Lejos de la salida y de la llegada se respira mejor. Lo de los caramelos no es una lluvia, es una negociación: los más hábiles son siempre los abuelos."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "cat": "sociedad",
+   "title": "La sombra tarda en llegar",
+   "big": "3.835",
+   "dek": "Son los árboles y palmeras que Sevilla está plantando hasta abril. Se reconocen por la punta blanca del tutor.",
+   "sumario": "3.835 árboles nuevos",
+   "body": [
+    "En agosto, en Sevilla, nadie pregunta por dónde se llega antes. Se pregunta por dónde hay sombra. Por eso un plan de árboles es aquí una cuestión muy seria, y merece leerse despacio el que el alcalde, José Luis Sanz, presentó el 23 de diciembre.",
+    "## Cuántos y dónde",
+    "El distrito Norte recibe más que ninguno, 1.026. Triana tendrá 561, y ahí está el dato llamativo: 419 irán a lugares donde no había árbol. En el Parque de María Luisa entran 109 y en el de Amate, 94.",
+    "## El naranjo ya no manda",
+    "La ciudad que huele a azahar planta esta vez solo 277 naranjos, reservados para tapar huecos en las hileras de siempre. Ganan el almez, con 344, y la morera, con 294. También llegan nombres de otra latitud, como el flamboyán o la erythrina, elegidos porque aguantan el calor y la sequía.",
+    "## La letra pequeña",
+    "No todo es bosque nuevo. Según el propio Ayuntamiento, 715 ejemplares compensan los retirados por grandes obras, sobre todo la línea 3 del metro, y otra parte repone los que faltaban. Los sitios realmente nuevos son 665. Las cifras son municipales y no hemos encontrado un balance independiente de cuántos árboles plantados en años anteriores siguen vivos.",
+    "El alcalde sostiene que el objetivo es que cada árbol arraigue y no batir un récord. Es un buen criterio, y fácil de comprobar: busca en tu calle un tutor con la punta blanca y vuelve en septiembre."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "cat": "lifestyle",
+   "title": "En enero también se sube",
+   "photo": "azoteas-setas",
+   "h": 100,
+   "sumario": "En enero también se sube",
+   "body": [
+    "Quien vive aquí lo sabe y casi nunca lo cuenta: la luz buena de Sevilla es la de invierno. Entra baja, dura poco y pinta de miel todo lo que toca. Desde la calle te la pierdes. Desde arriba, no.",
+    "## Dónde se sube",
+    "El Hotel Serras tiene en la séptima planta una azotea partida en dos. La piscina es para los huéspedes, pero el bar, Almagra, está abierto al público, con vistas a la Catedral. El Thompson abrió en septiembre en la antigua comisaría de la Gavidia; no hemos podido confirmar si se puede subir sin estar alojado, así que llama antes. Y las Setas, que no fallan.",
+    "## Tres reglas",
+    "Llega antes de la puesta de sol, no a la hora. Lleva abrigo aunque a mediodía sobrara. Y guarda el móvil después de la primera foto: la segunda ya la tienes."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "label": "In English",
+   "lang": "en",
+   "title": "Seville in January",
+   "dek": "The month the postcards forget, and a very good time to come.",
+   "sumario": "Seville in January, in English",
+   "body": [
+    "January is when Seville belongs to its people again. The light is low and golden, tables are easier to find, and the orange trees are heavy with fruit. Do not eat it: street oranges are bitter, and biting one is the city’s oldest practical joke. Buy the marmalade instead, from the nuns at Santa Paula.",
+    "## Tuesday 5: the Three Kings",
+    "Spain’s real Christmas night. The parade leaves the Casino de la Exposición at 4pm and crosses the centre, Macarena, Triana and Los Remedios. It is free. Bring a bag for the sweets.",
+    "## 14 to 17: flamenco fashion",
+    "The flamenco dress changes every year, and SIMOF, at FIBES, is where it happens: 48 shows in four days. Anyone can buy a ticket.",
+    "## 20 and 27: the Maestranza",
+    "Riccardo Chailly brings the Filarmonica della Scala on the 20th. Soprano Anna Netrebko sings on the 27th. Both at 8pm.",
+    "## Wednesday 20: Arsenal in town",
+    "Real Betis host Arsenal in the Champions League at La Cartuja, 9pm. Yes, the same night as La Scala.",
+    "## Any clear evening",
+    "Go up. Almagra, the rooftop bar at Hotel Serras, is open to the public, and the Setas viewpoint never fails. Arrive before sunset, and bring a coat."
+   ],
+   "creditos": [
+    "Sevibe Magazine. Número 1, enero de 2027. Revista digital independiente de Sevilla. Instagram: @sevibemagazine.",
+    "Textos preparados con ayuda de inteligencia artificial a partir de fuentes publicadas y contrastadas el 28 de diciembre de 2026. Horarios y precios pueden cambiar: confírmalos antes de salir. Sin publicidad ni relación con las marcas, instituciones y locales que aparecen."
+   ]
+  },
+  {
+   "tipo": "contra",
+   "photo": "giralda-noche",
+   "text": [
+    "The art of living Sevilla",
+    "Número 2: febrero de 2027"
+   ]
+  }
+ ]
+}
