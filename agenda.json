@@ -1,6 +1,6 @@
 [
  {
-  "date": "2026-12-28",
+  "date": "2026-12-30",
   "end": "2027-01-04",
   "name": {
    "es": "Los Reyes del Real Alcázar",
@@ -13,18 +13,6 @@
   "url": "https://alcazarsevilla.org/noticia/programacion-navidad-2026-real-alcazar-de-sevilla/"
  },
  {
-  "date": "2026-12-29",
-  "name": {
-   "es": "Orquesta Fundación Barenboim-Said",
-   "en": "Barenboim-Said Foundation orchestra"
-  },
-  "info": {
-   "es": "Teatro de la Maestranza, 20:00. Desde 10 €",
-   "en": "Teatro de la Maestranza, 8pm. From €10"
-  },
-  "url": "https://www.teatrodelamaestranza.es/es/shows/detalle/532/orquesta-fundacion-barenboim-said/"
- },
- {
   "date": "2026-12-30",
   "name": {
    "es": "Concierto de Año Nuevo",
@@ -35,6 +23,18 @@
    "en": "Teatro de la Maestranza, 8.30pm"
   },
   "url": "https://teatrodelamaestranza.koobin.events/?idioma=EN"
+ },
+ {
+  "date": "2026-12-30",
+  "name": {
+   "es": "Pregón de cierre de Rancio",
+   "en": "Rancio’s closing speech for 2026"
+  },
+  "info": {
+   "es": "Cartuja Center CITE, 18:00. De 22 a 27 €",
+   "en": "Cartuja Center CITE, 6pm. €22 to €27. In Spanish"
+  },
+  "url": "https://onsevilla.com/pregon-cierre-rancio-cartuja-center-sevilla-2026"
  },
  {
   "date": "2027-01-03",
@@ -123,6 +123,19 @@
   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/programacion-teatro-lope-de-vega-de-sevilla"
  },
  {
+  "date": "2027-01-08",
+  "end": "2027-01-14",
+  "name": {
+   "es": "We Love Flamenco",
+   "en": "We Love Flamenco"
+  },
+  "info": {
+   "es": "Hotel Alfonso XIII. Desfiles por la tarde, con entrada por desfile",
+   "en": "Hotel Alfonso XIII. Afternoon shows, ticketed one by one"
+  },
+  "url": "https://weloveflamenco.es/venta-de-entradas/"
+ },
+ {
   "end": "2027-01-10",
   "name": {
    "es": "KINPAKU, arte japonés sobre oro",
@@ -133,6 +146,18 @@
    "en": "Espacio Santa Clara, Calle Becas. Tue to Sat, 10am to 8pm; Sundays until 2pm. Free"
   },
   "url": "https://www.agendadesevilla.com/kinpaku/"
+ },
+ {
+  "date": "2027-01-11",
+  "name": {
+   "es": "Sevilla FC – Celta",
+   "en": "Sevilla FC v Celta"
+  },
+  "info": {
+   "es": "LaLiga en el Sánchez-Pizjuán, 21:00",
+   "en": "LaLiga at the Sánchez-Pizjuán, 9pm"
+  },
+  "url": "https://www.dorsal16.com/calendario-sevilla-fc-enero-2027-partidos/"
  },
  {
   "date": "2027-01-14",
@@ -146,29 +171,5 @@
    "en": "Fibes, 14 to 17 January"
   },
   "url": "https://secretosdesevilla.com/que-hacer-en-sevilla-enero-2027/"
- },
- {
-  "date": "2027-01-31",
-  "name": {
-   "es": "El Pele y Diego Amador",
-   "en": "El Pele and Diego Amador"
-  },
-  "info": {
-   "es": "Flamenco en el Teatro Lope de Vega, 19:00",
-   "en": "Flamenco at the Teatro Lope de Vega, 7pm"
-  },
-  "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/programacion-teatro-lope-de-vega-de-sevilla"
- },
- {
-  "end": "2027-01-31",
-  "name": {
-   "es": "Luminiscence",
-   "en": "Luminiscence"
-  },
-  "info": {
-   "es": "San Jacinto, Triana. 19:00 en inglés, 20:45 en español. Otra agenda lo da solo hasta el 30 de diciembre: confirma",
-   "en": "San Jacinto, Triana. 7pm in English, 8.45pm in Spanish. Another listing ends it on 30 December: check"
-  },
-  "url": "https://visitasevilla.es/evento/luminiscence-iglesia-san-jacinto/"
  }
 ]

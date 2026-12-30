@@ -295,5 +295,24 @@
   "secciones": [
    "cultura"
   ]
+ },
+ "cena-chuleton": {
+  "src": "photos/chuleton-brasa.jpg",
+  "alt": {
+   "es": "Chuletón a la brasa con sal gruesa y patatas",
+   "en": "Grilled beef chop with coarse salt and chips"
+  },
+  "caption": {
+   "es": "Chuletón con patatas. Imagen ilustrativa",
+   "en": "Beef chop with chips. Illustrative image"
+  },
+  "author": "Makoki20",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Chulet%C3%B3n_a_la_brasa.jpg",
+  "pos": "50% 45%",
+  "secciones": [
+   "sociedad",
+   "gastronomia"
+  ]
  }
 }
