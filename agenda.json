@@ -1,40 +1,16 @@
 [
  {
-  "date": "2026-12-30",
+  "date": "2027-01-02",
   "end": "2027-01-04",
   "name": {
    "es": "Los Reyes del Real Alcázar",
    "en": "Los Reyes del Real Alcázar, family music"
   },
   "info": {
-   "es": "Apeadero del Alcázar, 11:00 a 14:00. Sin función el 31 ni el 1",
-   "en": "Alcázar, Apeadero hall, 11am to 2pm. Not on 31 Dec or 1 Jan"
+   "es": "Apeadero del Alcázar, 11:00 a 14:00",
+   "en": "Alcázar, Apeadero hall, 11am to 2pm"
   },
   "url": "https://alcazarsevilla.org/noticia/programacion-navidad-2026-real-alcazar-de-sevilla/"
- },
- {
-  "date": "2026-12-30",
-  "name": {
-   "es": "Concierto de Año Nuevo",
-   "en": "New Year concert"
-  },
-  "info": {
-   "es": "Teatro de la Maestranza, 20:30",
-   "en": "Teatro de la Maestranza, 8.30pm"
-  },
-  "url": "https://teatrodelamaestranza.koobin.events/?idioma=EN"
- },
- {
-  "date": "2026-12-30",
-  "name": {
-   "es": "Pregón de cierre de Rancio",
-   "en": "Rancio’s closing speech for 2026"
-  },
-  "info": {
-   "es": "Cartuja Center CITE, 18:00. De 22 a 27 €",
-   "en": "Cartuja Center CITE, 6pm. €22 to €27. In Spanish"
-  },
-  "url": "https://onsevilla.com/pregon-cierre-rancio-cartuja-center-sevilla-2026"
  },
  {
   "date": "2027-01-03",
@@ -72,6 +48,18 @@
    "en": "LaLiga at La Cartuja stadium, 9pm"
   },
   "url": "https://101tvsevilla.es/sevilla-betis-y-malaga-ya-conocen-sus-horarios-para-la-jornada-18-de-laliga/"
+ },
+ {
+  "date": "2027-01-04",
+  "name": {
+   "es": "Heraldo Real",
+   "en": "The Royal Herald"
+  },
+  "info": {
+   "es": "Sale del Ateneo, calle Orfila, a las 17:30. Vuelve hacia las 20:30",
+   "en": "Leaves the Ateneo, Calle Orfila, at 5.30pm. Back around 8.30pm"
+  },
+  "url": "https://www.ateneodesevilla.es/ajuste-del-recorrido-del-heraldo-real-2027/"
  },
  {
   "end": "2027-01-05",
@@ -171,5 +159,17 @@
    "en": "Fibes, 14 to 17 January"
   },
   "url": "https://secretosdesevilla.com/que-hacer-en-sevilla-enero-2027/"
+ },
+ {
+  "end": "2027-03-18",
+  "name": {
+   "es": "Góngora hasta la Generación del 27",
+   "en": "Góngora and the Generation of ’27"
+  },
+  "info": {
+   "es": "Biblioteca Rector Machado y Núñez. Horario de festivos, sin confirmar",
+   "en": "Rector Machado y Núñez library. Holiday hours not confirmed"
+  },
+  "url": "https://www.cordobabn.com/andalucia/universidad-sevilla-anade-exposicion-gongora-programacion-centenario-generacion-27/20261229131401278684.html"
  }
 ]
