@@ -20,8 +20,8 @@
    "en": "ROSS New Year concert"
   },
   "info": {
-   "es": "Teatro de la Maestranza. Día 3, 19:00; día 4, 20:00. De 32 a 47 €",
-   "en": "Teatro de la Maestranza. 3rd at 7pm, 4th at 8pm. €32 to €47"
+   "es": "Offenbach, Strauss y Carmen. Maestranza. Día 3, 19:00; día 4, 20:00. De 32 a 47 €",
+   "en": "Offenbach, Strauss and Carmen. Maestranza. 3rd at 7pm, 4th at 8pm. €32 to €47"
   },
   "url": "https://onsevilla.com/concierto-ao-nuevo-2027-ross-maestranza-sevilla"
  },
@@ -32,8 +32,8 @@
    "en": "Navigalia"
   },
   "info": {
-   "es": "Muelle de la Sal, 2 €. Sin función el 31 ni el 1",
-   "en": "Muelle de la Sal, €2. Closed 31 Dec and 1 Jan"
+   "es": "Muelle de la Sal, 2 €. Hoy, día 1, no hay función",
+   "en": "Muelle de la Sal, €2. Closed on 1 January"
   },
   "url": "https://www.visitarsevilla.com/visitar-sevilla-en-navidad/"
  },
@@ -44,10 +44,10 @@
    "en": "Real Betis v Alavés"
   },
   "info": {
-   "es": "LaLiga en el estadio de La Cartuja, 21:00",
-   "en": "LaLiga at La Cartuja stadium, 9pm"
+   "es": "LaLiga en el estadio de La Cartuja, 21:00. De 26 a 66 €",
+   "en": "LaLiga at La Cartuja stadium, 9pm. €26 to €66"
   },
-  "url": "https://101tvsevilla.es/sevilla-betis-y-malaga-ya-conocen-sus-horarios-para-la-jornada-18-de-laliga/"
+  "url": "https://onsevilla.com/real-betis-alaves-liga-2026-2027"
  },
  {
   "date": "2027-01-04",
@@ -92,8 +92,8 @@
    "en": "Nativity scene at Fundación Cajasol"
   },
   "info": {
-   "es": "Plaza de San Francisco, 1. 11:00 a 21:00; el 31 y el 5, hasta las 14:00. Cierra el 1. Gratis",
-   "en": "Plaza de San Francisco, 1. 11am to 9pm; until 2pm on 31 Dec and 5 Jan. Closed 1 Jan. Free"
+   "es": "Plaza de San Francisco, 1. 11:00 a 21:00; el 5, hasta las 14:00. Cierra el 1. Gratis",
+   "en": "Plaza de San Francisco, 1. 11am to 9pm; until 2pm on the 5th. Closed 1 Jan. Free"
   },
   "url": "https://www.andaluciainformacion.es/sevilla/belenes-sevilla-2026-ruta-horarios/202612261024263573333.html"
  },
@@ -155,21 +155,21 @@
    "en": "SIMOF, flamenco fashion"
   },
   "info": {
-   "es": "Fibes, del 14 al 17 de enero",
-   "en": "Fibes, 14 to 17 January"
+   "es": "Fibes, de 11:00 a 22:00; domingo, hasta las 19:00. Desde 8,50 €",
+   "en": "Fibes, 11am to 10pm; Sunday until 7pm. From €8.50"
   },
-  "url": "https://secretosdesevilla.com/que-hacer-en-sevilla-enero-2027/"
+  "url": "https://onsevilla.com/simof-2027-sevilla-semana-internacional-moda-flamenca"
  },
  {
-  "end": "2027-03-18",
+  "date": "2027-01-20",
   "name": {
-   "es": "Góngora hasta la Generación del 27",
-   "en": "Góngora and the Generation of ’27"
+   "es": "Real Betis – Arsenal",
+   "en": "Real Betis v Arsenal"
   },
   "info": {
-   "es": "Biblioteca Rector Machado y Núñez. Horario de festivos, sin confirmar",
-   "en": "Rector Machado y Núñez library. Holiday hours not confirmed"
+   "es": "Champions en el estadio de La Cartuja, 21:00",
+   "en": "Champions League at La Cartuja stadium, 9pm"
   },
-  "url": "https://www.cordobabn.com/andalucia/universidad-sevilla-anade-exposicion-gongora-programacion-centenario-generacion-27/20261229131401278684.html"
+  "url": "https://mundobetis.com/2026/12/16/el-betis-puede-disputar-nueve-partidos-en-28-dias-en-enero/"
  }
 ]

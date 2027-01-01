@@ -1,5 +1,579 @@
 [
  {
+  "date": "2027-01-01",
+  "lead": "sociedad",
+  "stories": [
+   {
+    "id": "2027-01-01-precios-nuevos",
+    "cat": "sociedad",
+    "hora": "08:00",
+    "photo": "ayuntamiento",
+    "min": 4,
+    "title": {
+     "es": "Lo que cuesta volver a casa",
+     "en": "The price of getting home"
+    },
+    "dek": {
+     "es": "Anoche, a las doce, la ciudad cambió de año. El taxímetro, quizá. El autobús dice que no. Breve guía para saber qué se paga en Sevilla desde hoy.",
+     "en": "At midnight Seville changed year. The taxi meter may have, too. The buses say they haven’t. A short guide to what the city costs from today."
+    },
+    "facts": {
+     "title": {
+      "es": "Moverse en 2027",
+      "en": "Getting around in 2027"
+     },
+     "rows": [
+      [
+       {
+        "es": "Taxi, carrera mínima de día",
+        "en": "Taxi, daytime minimum"
+       },
+       {
+        "es": "4,62 € en 2026. 4,78 € con la tarifa nueva",
+        "en": "€4.62 in 2026. €4.78 under the new fares"
+       }
+      ],
+      [
+       {
+        "es": "Taxi al aeropuerto",
+        "en": "Taxi to the airport"
+       },
+       {
+        "es": "26 € laborables de día; 29 € noches y festivos. No cambia",
+        "en": "€26 on weekdays; €29 at night and on holidays. Unchanged"
+       }
+      ],
+      [
+       {
+        "es": "Taxi desde el estadio de La Cartuja",
+        "en": "Taxi from La Cartuja stadium"
+       },
+       {
+        "es": "Suplemento de 3,83 € tras partidos y conciertos, de 23:00 a 7:00",
+        "en": "€3.83 extra after matches and concerts, 11pm to 7am"
+       }
+      ],
+      [
+       {
+        "es": "Tussam, multiviaje",
+        "en": "City bus, multi-trip card"
+       },
+       {
+        "es": "0,41 € el viaje; 0,46 € con transbordo",
+        "en": "€0.41 a ride; €0.46 with a transfer"
+       }
+      ],
+      [
+       {
+        "es": "Tussam, billete sencillo",
+        "en": "City bus, single ticket"
+       },
+       {
+        "es": "1,40 €, sin descuento",
+        "en": "€1.40, no discount"
+       }
+      ]
+     ]
+    },
+    "body": {
+     "es": [
+      "El primer gasto del año casi nunca se elige. Es el taxi de vuelta, a una hora en la que nadie mira el taxímetro. Este año conviene mirarlo, aunque sea con un ojo.",
+      "En octubre, el Pleno del Ayuntamiento aprobó por unanimidad subir el taxi un 3,5%. La carrera mínima de un día laborable pasa de 4,62 a 4,78 euros. La más cara, la de las madrugadas de fin de semana, de 7,09 a 7,34.",
+      "## La letra pequeña",
+      "La fecha prevista era hoy. Pero falta una firma: las tarifas necesitan la autorización de la Junta de Andalucía, y a primera hora de hoy no hemos encontrado que se haya publicado. En 2026 pasó algo parecido y los precios no entraron en vigor hasta el 27 de enero. Hasta que llegue, manda la tarifa antigua. En caso de duda, pregunta antes de arrancar.",
+      "Dos cosas que ayudan. El viaje al aeropuerto tiene precio cerrado y no se mueve: 26 euros de día en laborable y 29 por la noche, los fines de semana y los festivos. Es decir, hoy, 29.",
+      "## El peaje del fútbol",
+      "La novedad tiene nombre de isla. Cuando haya partido o concierto en el estadio de La Cartuja, recoger a alguien allí entre las once de la noche y las siete de la mañana llevará un suplemento de 3,83 euros. El sector sostiene que sale mejor que antes, cuando el taxi podía acudir con el contador ya en marcha. El Betis juega allí el lunes a las nueve: si la tarifa está en vigor, la estrenará su afición.",
+      "## El autobús, en discusión",
+      "Tussam mantiene los descuentos: 0,41 euros por viaje con la tarjeta multiviaje y 0,46 con transbordo. El abono joven sigue a mitad de precio y los niños viajan gratis, aunque las fuentes no coinciden en la edad exacta. Tampoco en la duración: unas hablan de todo el año y otra, solo del primer semestre.",
+      "Ahí empieza el debate. FACUA y Podemos alertan de un anteproyecto de presupuestos con subidas, entre ellas casi un 12% en el multiviaje con transbordo. La empresa municipal responde que no está prevista ninguna subida. No nos consta que se haya aprobado.",
+      "## Lo que no viaja",
+      "En casa también se mueven cosas. El recibo del IBI baja un 1%, según las ordenanzas de este año. Y el sello para mandar una carta dentro de España pasa de 0,96 a 1,03 euros, por si alguien pensaba escribir todavía a los Reyes. En mano es gratis: el Heraldo sale el lunes."
+     ],
+     "en": [
+      "Nobody really chooses the first expense of the year. It’s the taxi home, at an hour when no one is watching the meter. This year it’s worth opening one eye.",
+      "In October the city council voted unanimously to raise taxi fares by 3.5%. The minimum daytime fare on a weekday goes from €4.62 to €4.78. The dearest one, for the small hours at weekends, goes from €7.09 to €7.34.",
+      "## The small print",
+      "Today was the planned start date. But the new fares need a signature from the regional government, the Junta de Andalucía, and early this morning we could not find any sign that it had been published. Something similar happened last year, when the 2026 prices only took effect on 27 January. Until the paperwork lands, the old fares apply. If in doubt, ask before you set off.",
+      "One thing visitors can count on: the airport run has a fixed price, and it isn’t changing. It is €26 on weekdays during the day, and €29 at night, at weekends and on public holidays. Today is a holiday, so €29.",
+      "## The football toll",
+      "The real novelty is at La Cartuja, the big stadium on the island across the river. After a match or a concert, being picked up there between 11pm and 7am will carry a €3.83 supplement. Drivers say it works out cheaper than before, when a cab could arrive with the meter already running. Real Betis play there on Monday at 9pm, so their fans may be the first to test it.",
+      "## The bus, under discussion",
+      "City buses keep their discounts: €0.41 a ride with a multi-trip card, or €0.46 if you change lines. A single ticket is €1.40, so the card pays for itself quickly. Our sources disagree on how long the discounts last: some say all year, another says only until June.",
+      "There is an argument under way, too. The consumer group FACUA and the left-wing party Podemos point to a draft budget with increases, including almost 12% on the card with transfers. The bus company says no rise is planned. We have found no evidence that one has been approved.",
+      "## Things that don’t move",
+      "Property tax drops by 1%. And posting a letter within Spain goes from €0.96 to €1.03, in case you still meant to write to the Three Kings, who bring the presents here on 6 January. Handing it over in person is free: their herald rides through the centre on Monday."
+     ]
+    },
+    "sources": [
+     {
+      "name": "El Mira: tarifas del taxi de Sevilla para 2027",
+      "url": "https://www.elmira.es/articulo/sevilla/carrera-minima-taxi-sevilla-subira-478-euros-2027-salir-cartuja-tendra-suplemento-fijo/20261022114254623823.html"
+     },
+     {
+      "name": "Andalucía Informa: el taxi y el suplemento de La Cartuja",
+      "url": "https://andaluciainforma.es/actualidad/coger-un-taxi-en-sevilla-sera-mas-caro-en-2027-y-salir-del-estadio-de-la-cartuja-tendra-un-suplemento-de-383-euros/"
+     },
+     {
+      "name": "Andalucía Información: qué cambia el 1 de enero de 2027",
+      "url": "https://www.andaluciainformacion.es/andalucia/que-cambia-que-sube-andalucia-1-enero-2027/202612310943173577765.html"
+     },
+     {
+      "name": "El Mira: Tussam responde a FACUA",
+      "url": "https://www.elmira.es/articulo/sevilla/prevista-ninguna-subida-tarifas-tussam-responde-facua-que-alertaba-bonobus-transbordo-12-mas-caro/20261231113844639197.html"
+     },
+     {
+      "name": "Sevilla Secreta: precios de Tussam en 2027",
+      "url": "https://sevillasecreta.co/descuentos-transporte-publico-multiviaje-tussam-2027-ayuntamiento-junta-sevilla/"
+     }
+    ],
+    "ig": {
+     "h": "Lo que cuesta volver a casa",
+     "p": "El taxi prevé subir un 3,5%. El autobús dice que no. Lo que se paga en Sevilla desde hoy.",
+     "en": "What getting around Seville costs now.",
+     "caption": "El primer gasto del año casi nunca se elige: es el taxi de vuelta.\n\nEl Ayuntamiento aprobó subirlo un 3,5%: la carrera mínima de día pasa de 4,62 a 4,78 €. Estaba previsto para hoy, pero hace falta el sí de la Junta y no hemos encontrado que se haya publicado. Si dudas, pregunta antes de arrancar. Al aeropuerto no cambia: 26 € en laborable de día, 29 € por la noche y en festivos como hoy.\n\nEl autobús sigue a 0,41 € el viaje con la multiviaje, 0,46 € con transbordo. El billete sencillo, 1,40 €.\n\n🇬🇧 Taxi fares are due to rise 3.5%, once the regional government signs off. Airport run: still €26, or €29 at night and on holidays. Buses: €0.41 a ride with a multi-trip card.\n\n📷 Anual, CC BY 3.0. Foto de archivo\n\n#Sevilla #TaxiSevilla #Tussam #AñoNuevo #SevibeMagazine"
+    },
+    "x": "El taxi de Sevilla prevé subir un 3,5%: de 4,62 a 4,78 € la carrera mínima. Era para hoy, pero falta el sí de la Junta y no lo hemos visto publicado. Al aeropuerto no cambia: 26 €, o 29 en festivos como hoy."
+   },
+   {
+    "id": "2027-01-01-revista-numero-uno",
+    "cat": "moda",
+    "hora": "11:00",
+    "photo": "bailaora-lunares",
+    "min": 2,
+    "title": {
+     "es": "Número uno, con volantes",
+     "en": "Issue one comes with ruffles"
+    },
+    "dek": {
+     "es": "Sale el primer número mensual de Sevibe. En portada, el traje que caduca cada año. Y dentro, algo que entonces no sabíamos: lo que cuesta ir a verlo.",
+     "en": "Sevibe’s first monthly issue is out. On the cover, a dress with an expiry date. And here, something we didn’t know at press time: what it costs to go and see it."
+    },
+    "facts": {
+     "title": {
+      "es": "SIMOF 2027",
+      "en": "SIMOF 2027"
+     },
+     "rows": [
+      [
+       {
+        "es": "Cuándo",
+        "en": "When"
+       },
+       {
+        "es": "Del 14 al 17 de enero. De 11:00 a 22:00; el domingo, hasta las 19:00",
+        "en": "14 to 17 January. 11am to 10pm; Sunday until 7pm"
+       }
+      ],
+      [
+       {
+        "es": "Dónde",
+        "en": "Where"
+       },
+       {
+        "es": "Fibes, avenida Alcalde Luis Uruñuela, 1",
+        "en": "Fibes, Avenida Alcalde Luis Uruñuela, 1"
+       }
+      ],
+      [
+       {
+        "es": "Entradas",
+        "en": "Tickets"
+       },
+       {
+        "es": "8,50 € el recinto; 16,50 € los desfiles, según OnSevilla",
+        "en": "€8.50 for the fair; €16.50 for the shows, according to OnSevilla"
+       }
+      ],
+      [
+       {
+        "es": "Ojo",
+        "en": "Take care"
+       },
+       {
+        "es": "La empresa que vende las entradas ha sufrido un ataque informático",
+        "en": "The ticketing company has been hit by a cyberattack"
+       }
+      ]
+     ]
+    },
+    "body": {
+     "es": [
+      "Hay quien empieza el año con una agenda nueva y quien lo empieza con una agenda nueva y ninguna intención. Nosotros lo empezamos con una revista. El número uno de la edición mensual de Sevibe tiene 24 páginas, es de enero y se abre como las de papel, en PDF, desde esta misma web.",
+      "La portada va de volantes porque enero, en Sevilla, va de volantes. El traje de flamenca cambia cada temporada, y del 14 al 17 se decide en SIMOF cómo será el de abril. Dentro hay también un calendario de 31 días, la noche en que La Scala y el Arsenal coinciden en la ciudad y la naranja que nadie se come.",
+      "## Una corrección a tiempo",
+      "Al cerrar el número escribimos que no habíamos encontrado los precios de SIMOF. Ahora hay unos publicados. Según la guía OnSevilla, entrar al recinto cuesta 8,50 euros y la entrada con desfiles, 16,50. Los menores de diez años no pagan, salvo que ocupen asiento en la pasarela. En la ficha de Fibes no aparecen los importes, así que míralos antes de ir.",
+      "## Y un aviso",
+      "Fibes comunicó ayer que Vivaticket, la empresa que gestiona su venta de entradas, ha sufrido un ataque informático. Pide desconfiar de mensajes sobre devoluciones o cambios, no dar datos bancarios ni contraseñas y guardar los justificantes. Si ya compraste, revisa los movimientos del banco. El volante puede esperar."
+     ],
+     "en": [
+      "Some people start the year with a new diary. We’re starting it with a magazine. The first monthly issue of Sevibe is out: January, 24 pages, laid out like a printed one and available as a PDF on this site. It’s mostly in Spanish, with a page in English on how to spend the month here.",
+      "The cover is all ruffles because January in Seville is all ruffles. The flamenco dress is the rare traditional costume that goes out of fashion: it changes every season. SIMOF, the flamenco fashion week, runs from 14 to 17 January, and it’s where next April’s dress gets decided. Inside you’ll also find a 31-day calendar, the night La Scala and Arsenal are both in town, and the orange nobody eats.",
+      "## A timely correction",
+      "At press time we said we couldn’t find SIMOF’s ticket prices. Some have now been published. According to the local guide OnSevilla, it’s €8.50 to enter the fair and €16.50 with the catwalk shows. Under-tens go free unless they take up a seat at a show. The venue’s own page doesn’t list prices, so check before you go.",
+      "## And a warning",
+      "Yesterday the venue, Fibes, said that Vivaticket, the company that sells its tickets, has suffered a cyberattack. It asks buyers to distrust messages about refunds or changes, never to hand over bank details or passwords, and to keep their receipts. If you’ve already bought, check your bank statement. The ruffles can wait."
+     ]
+    },
+    "sources": [
+     {
+      "name": "Fibes: SIMOF 2027 y comunicado sobre Vivaticket",
+      "url": "https://fibes.es/evento/simof-2027/"
+     },
+     {
+      "name": "OnSevilla: SIMOF 2027, horarios y precios",
+      "url": "https://onsevilla.com/simof-2027-sevilla-semana-internacional-moda-flamenca"
+     }
+    ],
+    "ig": {
+     "h": "Nuestro número uno ya está aquí",
+     "p": "24 páginas de enero en Sevilla: volantes, La Scala, el Arsenal y una naranja que nadie se come.",
+     "en": "Our first monthly issue is out.",
+     "pos": "45% 0%",
+     "caption": "Otros empiezan el año con propósitos. Nosotros, con una revista.\n\nEl número uno de Sevibe Magazine es de enero y tiene 24 páginas: el traje de flamenca que caduca cada año, la noche en que coinciden La Scala y el Arsenal, la naranja que nadie se come y un calendario con los 31 días. Se lee en PDF en la web de Sevibe.\n\nUn dato que llegó después del cierre: SIMOF, del 14 al 17 de enero en Fibes, cuesta 8,50 € el recinto y 16,50 € con desfiles, según OnSevilla. Y un aviso: la empresa que vende las entradas de Fibes ha sufrido un ataque informático. No des datos a nadie que te escriba por una devolución.\n\n🇬🇧 Our first monthly issue is out: 24 pages on January in Seville, with one in English.\n\n📷 Schnobby, CC BY-SA 4.0. Foto de archivo\n\n#SevibeMagazine #Sevilla #SIMOF2027 #ModaFlamenca"
+    },
+    "x": "Otros empiezan el año con propósitos. Nosotros, con una revista: el número uno de Sevibe ya está aquí. 24 páginas sobre enero en Sevilla, del traje que caduca a la naranja que nadie se come."
+   },
+   {
+    "id": "2027-01-01-mosto-aljarafe",
+    "cat": "gastronomia",
+    "hora": "13:00",
+    "photo": "azulejo-triana",
+    "min": 3,
+    "title": {
+     "es": "Este mosto no es para niños",
+     "en": "Not that kind of grape juice"
+    },
+    "dek": {
+     "es": "En media España es un zumo. A las puertas de Sevilla es un vino turbio, joven y con prisa, que se acaba antes que el invierno.",
+     "en": "In most of Spain “mosto” is a soft drink. Just outside Seville it’s a cloudy young wine that won’t outlast the winter."
+    },
+    "facts": {
+     "title": {
+      "es": "Mosto en Umbrete",
+      "en": "Mosto in Umbrete"
+     },
+     "rows": [
+      [
+       {
+        "es": "Temporada",
+        "en": "Season"
+       },
+       {
+        "es": "Más o menos, de noviembre a febrero",
+        "en": "Roughly November to February"
+       }
+      ],
+      [
+       {
+        "es": "Bodega El Cano",
+        "en": "Bodega El Cano"
+       },
+       {
+        "es": "Traspalacio, 61. Tel. 711 788 481. De tapas, menos de 10 €; de raciones, de 10 a 20 €",
+        "en": "Traspalacio, 61. Tel. 711 788 481. Tapas under €10; bigger plates €10 to €20"
+       }
+      ],
+      [
+       {
+        "es": "Casa Batato",
+        "en": "Casa Batato"
+       },
+       {
+        "es": "Paseo del Primero de Mayo, 14. Tel. 955 715 051. Cierra los lunes por la noche",
+        "en": "Paseo del Primero de Mayo, 14. Tel. 955 715 051. Closed Monday nights"
+       }
+      ],
+      [
+       {
+        "es": "Hoy, día 1",
+        "en": "Today, 1 January"
+       },
+       {
+        "es": "Sin confirmar si abren. Llama antes",
+        "en": "Opening not confirmed. Call first"
+       }
+      ]
+     ]
+    },
+    "body": {
+     "es": [
+      "Pide un mosto en Madrid y te traerán un zumo con una aceituna. Pídelo en el Aljarafe y te traerán un vino. La palabra es la misma; la tarde, no.",
+      "El de aquí es el vino de la última vendimia, que fermenta unas semanas y se bebe sin crianza. Sale blanco, algo turbio porque no se filtra, y va a vaso pequeño. Se hace con uvas que rara vez salen en las etiquetas, como la zalema y la garrido fino. No tiene denominación de origen ni parece echarla de menos.",
+      "## Por qué ahora",
+      "La temporada va, más o menos, de noviembre a febrero. Después es difícil encontrarlo. Es un vino al revés: los demás presumen de años, este presume de semanas. Enero es, por tanto, su edad adulta.",
+      "## Dónde",
+      "Umbrete es el pueblo que más lo celebra, con fiesta propia en otoño. En Bodega El Cano lo sirven de barril y lo acompañan con menudo, carrillada o espinacas con garbanzos. Casa Batato lo pone en temporada y tiene cocido, rabo de toro y huevos con tomate. En Bormujos, Pepe Girón sirve mosto de cosecha propia.",
+      "También lo hay en Villanueva del Ariscal, Espartinas y Bollullos de la Mitación. Son fichas de guías gastronómicas y no visitas nuestras, así que confirma los horarios, sobre todo estos días de fiesta.",
+      "## La única norma",
+      "Entra fácil, y ese es el problema. A Umbrete, Bormujos y Bollullos llegan autobuses del Consorcio de Transportes. Si vais en coche, que alguien pida el otro mosto, el de la aceituna."
+     ],
+     "en": [
+      "Order a mosto in Madrid and you’ll get grape juice with an olive in it. Order one in the Aljarafe, the hills just west of Seville, and you’ll get wine. Same word, very different afternoon.",
+      "Here it means the wine from the latest harvest, fermented for a few weeks and drunk without ageing. It’s white, a little cloudy because nobody filters it, and it comes in a small glass. The grapes, such as zalema and garrido fino, rarely make it onto a label. There’s no official appellation, and nobody seems to mind.",
+      "## Why now",
+      "The season runs roughly from November to February. After that it’s hard to find. Other wines boast about their years; this one boasts about its weeks. In January it’s practically middle-aged.",
+      "## Where",
+      "Umbrete is the village that makes the most fuss about it, with its own autumn festival. Bodega El Cano pours it from the barrel alongside tripe stew, braised pork cheek or spinach with chickpeas, a Seville classic. Casa Batato serves it in season, with oxtail and hearty stews. In nearby Bormujos, Bodega Pepe Girón makes its own.",
+      "We’ve taken these details from food guides rather than our own visits, so call ahead, especially on a public holiday like today.",
+      "## The only rule",
+      "It goes down very easily, which is the problem. Metropolitan buses run from Seville to Umbrete, Bormujos and Bollullos. If you’re driving, have the other mosto. The one with the olive."
+     ]
+    },
+    "sources": [
+     {
+      "name": "Andaluces Diario: la ruta del mosto por el Aljarafe",
+      "url": "https://www.andalucesdiario.es/ruta-mosto-aljarafe-sevilla/"
+     },
+     {
+      "name": "Cosas de Comé Sevilla: bodegas de mosto",
+      "url": "https://sevilla.cosasdecome.es/24-bodegas-de-mosto-para-paladear-el-aljarafe/"
+     },
+     {
+      "name": "Cosas de Comé Sevilla: Bodega El Cano",
+      "url": "https://sevilla.cosasdecome.es/establecimiento/bodega-el-cano/"
+     },
+     {
+      "name": "Cosas de Comé Sevilla: Casa Batato",
+      "url": "https://sevilla.cosasdecome.es/establecimiento/casa-batato/"
+     },
+     {
+      "name": "Salir por Sevilla: ruta del mosto",
+      "url": "https://salirporsevilla.com/ruta-mosto-aljarafe-sevillano/"
+     }
+    ],
+    "ig": {
+     "h": "Este mosto no es para niños",
+     "p": "En el Aljarafe es un vino joven y turbio que se acaba en febrero. Hay que darse prisa.",
+     "en": "In these hills, “mosto” is wine.",
+     "pos": "58% 50%",
+     "caption": "Pide un mosto en Madrid y te traen un zumo con una aceituna. Pídelo en Umbrete y te traen un vino.\n\nEs el de la última vendimia: joven, turbio y servido en vaso pequeño. Dura, más o menos, hasta febrero. Dos sitios en Umbrete: Bodega El Cano (Traspalacio, 61) y Casa Batato (Paseo del Primero de Mayo, 14), con guisos de cuchara al lado. No hemos confirmado si abren hoy, así que llama antes. No es publicidad.\n\nSe puede ir en autobús. Y se debe: entra solo.\n\n🇬🇧 In the villages west of Seville, “mosto” isn’t grape juice. It’s a cloudy young wine, in season until about February. Take the bus.\n\n📷 Anual, CC BY-SA 4.0. Azulejos de Triana. Imagen ilustrativa\n\n#Mosto #Aljarafe #Umbrete #GastronomíaSevilla #SevibeMagazine"
+    },
+    "x": "Pide un mosto en Madrid y te traen un zumo con una aceituna. Pídelo en Umbrete y te traen un vino: joven, turbio y con fecha de caducidad. Dura más o menos hasta febrero. Mejor en autobús."
+   },
+   {
+    "id": "2027-01-01-ross-ano-nuevo",
+    "cat": "cultura",
+    "hora": "15:00",
+    "photo": "teatro-maestranza",
+    "min": 2,
+    "title": {
+     "es": "Carmen vuelve por París",
+     "en": "Carmen comes home via Paris"
+    },
+    "dek": {
+     "es": "Este mediodía el vals es de Viena. El domingo es de Sevilla, con can-can, dos cantantes y una cigarrera que inventaron los franceses.",
+     "en": "New Year’s Day belongs to Vienna. Sunday belongs to Seville, with a can-can, two singers and a local heroine invented by the French."
+    },
+    "facts": {
+     "title": {
+      "es": "Concierto de Año Nuevo de la ROSS",
+      "en": "ROSS New Year concert"
+     },
+     "rows": [
+      [
+       {
+        "es": "Cuándo",
+        "en": "When"
+       },
+       {
+        "es": "Domingo 3, 19:00. Lunes 4, 20:00",
+        "en": "Sunday 3 at 7pm. Monday 4 at 8pm"
+       }
+      ],
+      [
+       {
+        "es": "Dónde",
+        "en": "Where"
+       },
+       {
+        "es": "Teatro de la Maestranza, paseo de Cristóbal Colón, 22",
+        "en": "Teatro de la Maestranza, Paseo de Cristóbal Colón, 22"
+       }
+      ],
+      [
+       {
+        "es": "Cuánto",
+        "en": "How much"
+       },
+       {
+        "es": "De 32 a 47 €",
+        "en": "€32 to €47"
+       }
+      ],
+      [
+       {
+        "es": "Quién",
+        "en": "Who"
+       },
+       {
+        "es": "Rodrigo Tomillo, Soraya Méncid y Adèle Charvet",
+        "en": "Rodrigo Tomillo, Soraya Méncid and Adèle Charvet"
+       }
+      ]
+     ]
+    },
+    "body": {
+     "es": [
+      "La sevillana más famosa del mundo nació en París. Carmen se estrenó allí en 1875, con música de un compositor que no llegó a pisar España, y desde entonces la ciudad convive con ella como con una prima lejana: con cariño y con alguna corrección.",
+      "El domingo vuelve de visita. La Sinfónica de Sevilla la ha colado en su concierto de Año Nuevo, el que cada enero recuerda que Viena no tiene la exclusiva del vals.",
+      "## Primero, Offenbach",
+      "El programa se llama Belle Nuit d’Amour, como empieza la barcarola de Los cuentos de Hoffmann, y dedica la primera mitad al hombre que hizo reír a París. Estará la obertura de Orfeo en los infiernos, que casi nadie conoce por su nombre y todo el mundo reconoce en cuanto llega el can-can.",
+      "## Después, los primos de Viena",
+      "En la segunda parte mandan los Strauss, con una broma dentro: Eduard, el hermano pequeño, convirtió Carmen en una cuadrilla de baile. Suena aquí junto a la Chanson bohème de la ópera original, así que se puede comparar. Para terminar, El bello Danubio azul y la Marcha Radetzky. Es la única noche del año en que aplaudir a destiempo está bien visto.",
+      "Dirige el sevillano Rodrigo Tomillo y cantan la soprano Soraya Méncid y la mezzo Adèle Charvet. Hay dos funciones. La del lunes coincide con el Betis y cae después del Heraldo Real: el centro estará lleno. No hemos podido comprobar cuántas entradas quedan."
+     ],
+     "en": [
+      "The most famous woman in Seville was born in Paris. Carmen, the cigarette girl with the dangerous habanera, first walked on stage there in 1875, with music by Georges Bizet, who never set foot in Spain. The city treats her like a distant cousin: fondly, with a few corrections.",
+      "On Sunday she’s back for a visit. The Real Orquesta Sinfónica de Sevilla, the city’s symphony orchestra, has slipped her into its New Year concert, the annual reminder that Vienna doesn’t own the waltz.",
+      "## First, Offenbach",
+      "The programme is called Belle Nuit d’Amour, after the barcarolle from The Tales of Hoffmann, and the first half is devoted to the man who made Paris laugh. It includes the overture to Orpheus in the Underworld. You may not know the title, but you’ll know it when the can-can starts.",
+      "## Then the Viennese relatives",
+      "The second half belongs to the Strauss family, with a joke tucked inside: Eduard, the youngest brother, turned Carmen into a set of ballroom dances. You’ll hear it alongside the real thing, the Chanson bohème from the opera, and can decide who wins. It ends with The Blue Danube and the Radetzky March, when clapping along is not only allowed but expected.",
+      "Seville-born Rodrigo Tomillo conducts, with soprano Soraya Méncid and mezzo Adèle Charvet. Of the two nights, Sunday is the easier one: on Monday the Three Kings’ herald parades through the centre, so expect crowds. We couldn’t check how many tickets are left."
+     ]
+    },
+    "sources": [
+     {
+      "name": "Andalucía Información: la ROSS recibe 2027 en el Maestranza",
+      "url": "https://www.andaluciainformacion.es/sevilla/concierto-ano-nuevo-ross-sevilla-maestranza/202612291721053577119.html"
+     },
+     {
+      "name": "Beckmesser: Belle Nuit d’Amour, el programa",
+      "url": "https://www.beckmesser.com/ross-belle-nuit-damour-offenbach-strauss-bizet/"
+     },
+     {
+      "name": "OnSevilla: horarios y precios",
+      "url": "https://onsevilla.com/concierto-ao-nuevo-2027-ross-maestranza-sevilla"
+     }
+    ],
+    "ig": {
+     "h": "Carmen vuelve por París",
+     "p": "Can-can, valses y una cigarrera: el Año Nuevo de la Sinfónica. Domingo y lunes, desde 32 €.",
+     "en": "Seville’s own New Year concert.",
+     "caption": "La sevillana más famosa del mundo nació en París, en 1875, y su compositor no llegó a pisar España. El domingo viene de visita.\n\nLa Sinfónica de Sevilla la ha colado en su concierto de Año Nuevo, entre el can-can de Offenbach, El bello Danubio azul y la Marcha Radetzky. Es decir: se puede aplaudir.\n\nDomingo 3, 19:00, y lunes 4, 20:00. Teatro de la Maestranza. De 32 a 47 €. Dirige el sevillano Rodrigo Tomillo. No hemos podido comprobar cuántas entradas quedan.\n\n¿Tú eres de marcar el compás o de mirar mal al que lo marca?\n\n🇬🇧 Seville’s own New Year concert: Offenbach, Strauss and a little Carmen. 3 January at 7pm, 4 January at 8pm. €32 to €47.\n\n📷 Anual, CC BY-SA 4.0. Foto de archivo\n\n#ROSS #TeatroDeLaMaestranza #Sevilla #ConciertoDeAñoNuevo #SevibeMagazine"
+    },
+    "x": "La sevillana más famosa del mundo nació en París. El domingo vuelve, colada en el concierto de Año Nuevo de la Sinfónica entre un can-can y el Danubio. Maestranza, día 3 a las 19:00 y día 4 a las 20:00. De 32 a 47 €."
+   },
+   {
+    "id": "2027-01-01-betis-enero",
+    "cat": "sport",
+    "hora": "19:00",
+    "photo": "betis-sevilla-cartuja",
+    "min": 2,
+    "title": {
+     "es": "La cuesta de enero es verde",
+     "en": "January, uphill and in green"
+    },
+    "dek": {
+     "es": "Otros se apuntan al gimnasio. El Betis tiene ocho partidos en 28 días, nueve si gana en Castellón, y entre medias el Arsenal, el Madrid y el Bayern.",
+     "en": "Other people join a gym. Real Betis have eight matches in 28 days, nine if the Cup goes well, with Arsenal, Real Madrid and Bayern in the middle."
+    },
+    "facts": {
+     "title": {
+      "es": "Enero en La Cartuja",
+      "en": "January at La Cartuja"
+     },
+     "rows": [
+      [
+       {
+        "es": "Betis – Alavés",
+        "en": "Betis v Alavés"
+       },
+       {
+        "es": "Lunes 4, 21:00. Entradas de 26 a 66 €, con precio variable",
+        "en": "Monday 4, 9pm. Tickets €26 to €66, prices may change"
+       }
+      ],
+      [
+       {
+        "es": "Betis – Deportivo",
+        "en": "Betis v Deportivo"
+       },
+       {
+        "es": "Sábado 16, 18:30. Confírmalo: algunas webs aún dan el 17",
+        "en": "Saturday 16, 6.30pm. Double-check: some sites still say the 17th"
+       }
+      ],
+      [
+       {
+        "es": "Betis – Arsenal",
+        "en": "Betis v Arsenal"
+       },
+       {
+        "es": "Miércoles 20, 21:00. Champions",
+        "en": "Wednesday 20, 9pm. Champions League"
+       }
+      ],
+      [
+       {
+        "es": "Betis – Elche",
+        "en": "Betis v Elche"
+       },
+       {
+        "es": "Domingo 31, 12:00, según Betisweb",
+        "en": "Sunday 31, noon, according to Betisweb"
+       }
+      ]
+     ]
+    },
+    "body": {
+     "es": [
+      "El propósito clásico de enero es hacer más deporte. Hay un grupo de señores en la ciudad deportiva Luis del Sol que no ha podido negociarlo.",
+      "El Betis vuelve a jugar el lunes, contra el Alavés, y ya no para. Son ocho partidos entre el 4 y el 31. Si pasa su eliminatoria de Copa en Castellón, nueve: uno cada tres días, más o menos lo que dura un propósito.",
+      "## El calendario, de un vistazo",
+      "Alavés el 4. Castellón, en Copa, el 7. Espanyol fuera el 10. Deportivo el 16. Y entonces, la semana larga: el Arsenal en La Cartuja el miércoles 20, el Real Madrid en el Bernabéu el domingo 24 y el Bayern en Múnich el 27. El Elche, el 31, será seguramente la primera vez que alguien respire.",
+      "## Quién llega",
+      "La plantilla volvió al trabajo el miércoles, tras ocho días de vacaciones, con tres caras que se echaban de menos: Pablo Fornals, Valentín Gómez y Giovani Lo Celso. A este último no se le esperaba hasta mediados de mes. Falta saber si entrarán en la lista del lunes.",
+      "## Si vas el lunes",
+      "A las nueve, antevíspera de Reyes y noche de Heraldo en el centro. La previsión publicada habla de nubes, sin lluvia y con mínima de nueve grados. Y una novedad para la vuelta: está previsto un suplemento de 3,83 euros en los taxis que recojan en el estadio a partir de las once. Lo contamos en la historia de esta mañana. Ese día aún puede no estar en vigor; el frío, sí.",
+      "El otro lado de la ciudad tampoco descansa: el Sevilla juega el domingo en Villarreal. Enero no distingue de colores."
+     ],
+     "en": [
+      "The classic January resolution is to do more exercise. There’s a group of men at Real Betis’s training ground who didn’t get to negotiate theirs.",
+      "Betis, the green half of a city split between two clubs, play Alavés on Monday and then barely stop. It’s eight matches between the 4th and the 31st. If they win their Cup tie at Castellón, it’s nine: one every three days, which is about how long a resolution lasts.",
+      "## The month at a glance",
+      "Alavés at home on the 4th. Castellón away, in the Cup, on the 7th. Espanyol away on the 10th. Deportivo at home on the 16th. Then the long week: Arsenal in Seville on Wednesday 20, Real Madrid away on Sunday 24 and Bayern in Munich on the 27th. By Elche, on the 31st, someone may finally sit down.",
+      "## Who’s back",
+      "The squad returned to training on Wednesday after eight days off, with three welcome faces: Pablo Fornals, Valentín Gómez and the Argentine Giovani Lo Celso, who wasn’t expected until mid-month. We don’t yet know whether they’ll be in Monday’s squad.",
+      "## If you’re going on Monday",
+      "Kick-off is at 9pm at La Cartuja, Betis’s temporary home while their own stadium is rebuilt. The published forecast is cloudy and dry, with a low of 9°C, so bring a coat. Late kick-offs mean late taxis: a new €3.83 supplement is planned for pick-ups there after 11pm on match nights, though it may not be in force yet.",
+      "The other half of the city gets no rest either. Sevilla FC play at Villarreal on Sunday. January doesn’t take sides."
+     ]
+    },
+    "sources": [
+     {
+      "name": "Betisweb: el calendario de enero",
+      "url": "https://www.betisweb.com/web/calendario-muy-cargado-para-el-real-betis-en-enero/"
+     },
+     {
+      "name": "MundoBetis: nueve partidos en 28 días",
+      "url": "https://mundobetis.com/2026/12/16/el-betis-puede-disputar-nueve-partidos-en-28-dias-en-enero/"
+     },
+     {
+      "name": "El Mira: la vuelta a los entrenamientos",
+      "url": "https://www.elmira.es/articulo/futbol/real-betis-regresa-entrenamiento-tres-grandes-novedades/20261230112924638811.html"
+     },
+     {
+      "name": "OnSevilla: entradas del Betis – Alavés",
+      "url": "https://onsevilla.com/real-betis-alaves-liga-2026-2027"
+     },
+     {
+      "name": "Sevilla Actualidad: previsión del tiempo",
+      "url": "https://www.sevillaactualidad.com/sevilla/603312-las-primeras-lluvias-de-2027-ya-tienen-fecha-en-sevilla-asi-sera-el-tiempo-en-ano-nuevo-segun-la-aemet/"
+     }
+    ],
+    "ig": {
+     "h": "La cuesta de enero es verde",
+     "p": "Ocho partidos en 28 días para el Betis. Nueve, si gana en Castellón. Empieza el lunes.",
+     "en": "Eight matches in 28 days for Betis.",
+     "caption": "Tú te has apuntado al gimnasio. El Betis tiene ocho partidos en 28 días, y nueve si pasa en Castellón.\n\nAlavés el 4. Castellón el 7. Espanyol el 10. Deportivo el 16. Y una semana para enmarcar o para olvidar: Arsenal en La Cartuja el 20, Real Madrid fuera el 24 y Bayern en Múnich el 27. Cierra el Elche, el 31.\n\nEl primero, este lunes a las 21:00 en La Cartuja. Entradas publicadas de 26 a 66 €, con precio variable. Lleva abrigo.\n\n¿Con cuál de los ocho te quedas?\n\n🇬🇧 Real Betis play eight matches in 28 days, with Arsenal, Real Madrid and Bayern in a single week. First up: Alavés, Monday 4 January, 9pm, La Cartuja.\n\n📷 LuisMora4B, CC BY-SA 4.0. Un Betis-Sevilla. Foto de archivo\n\n#RealBetis #LaCartuja #Sevilla #LaLiga #SevibeMagazine"
+    },
+    "x": "Tú te has apuntado al gimnasio. El Betis tiene ocho partidos en 28 días, y nueve si pasa en Castellón. Arsenal, Madrid y Bayern caen en la misma semana. Empieza el lunes: Alavés, 21:00, La Cartuja."
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "lead": "cultura",
   "stories": [
