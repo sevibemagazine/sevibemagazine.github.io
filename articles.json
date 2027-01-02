@@ -1,5 +1,633 @@
 [
  {
+  "date": "2027-01-02",
+  "lead": "lifestyle",
+  "stories": [
+   {
+    "id": "2027-01-02-plan-para-la-lluvia",
+    "cat": "lifestyle",
+    "hora": "08:00",
+    "photo": "azoteas-setas",
+    "min": 4,
+    "title": {
+     "es": "Por si hoy llueve",
+     "en": "In case it rains today"
+    },
+    "dek": {
+     "es": "Sevilla sabe qué hacer a cuarenta grados. Con un paraguas se queda en blanco. Seis sitios con techo para el primer sábado del año, y un motivo para mojarse.",
+     "en": "Seville knows exactly what to do at 40 degrees. Hand it an umbrella and it panics. Five places with a roof for the first Saturday of the year, and one reason to get wet."
+    },
+    "facts": {
+     "title": {
+      "es": "Sábado a cubierto",
+      "en": "Saturday under cover"
+     },
+     "rows": [
+      [
+       {
+        "es": "Museo de Bellas Artes",
+        "en": "Fine Arts Museum"
+       },
+       {
+        "es": "Plaza del Museo, 9. De 9:00 a 21:00. 1,50 €; gratis para ciudadanos de la UE",
+        "en": "Plaza del Museo, 9. 9am to 9pm. €1.50; free for EU citizens"
+       }
+      ],
+      [
+       {
+        "es": "Archivo de Indias",
+        "en": "Archive of the Indies"
+       },
+       {
+        "es": "Junto a la Catedral. De 9:30 a 17:00. Gratis",
+        "en": "Next to the Cathedral. 9.30am to 5pm. Free"
+       }
+      ],
+      [
+       {
+        "es": "CaixaForum",
+        "en": "CaixaForum"
+       },
+       {
+        "es": "Calle López Pintado. De 10:00 a 20:00. 6 €; gratis para menores de 16",
+        "en": "Calle López Pintado. 10am to 8pm. €6; free for under-16s"
+       }
+      ],
+      [
+       {
+        "es": "CAAC, La Cartuja",
+        "en": "CAAC, contemporary art"
+       },
+       {
+        "es": "Américo Vespucio, 2. De 10:00 a 20:00. Los sábados, gratis",
+        "en": "Américo Vespucio, 2. 10am to 8pm. Free on Saturdays"
+       }
+      ],
+      [
+       {
+        "es": "Heraldo Real de Triana",
+        "en": "Triana’s Royal Herald"
+       },
+       {
+        "es": "Sale de Santa Ana a las 18:00. Llega hacia las 21:00",
+        "en": "Leaves Santa Ana church at 6pm. Ends around 9pm"
+       }
+      ]
+     ]
+    },
+    "body": {
+     "es": [
+      "En Sevilla hay un protocolo para el calor: persiana, siesta y calle a partir de las nueve. Para la lluvia no hay nada escrito. Caen cuatro gotas y la ciudad se queda en el portal, mirando al cielo como si alguien hubiera incumplido un contrato.",
+      "Hoy puede pasar. La previsión de la Aemet que recogía Sevilla Actualidad daba un 55% de probabilidad de lluvia a partir del mediodía, con 19 grados de máxima. Otra consultada esta madrugada la rebaja al 25%. Traducido: coge el paraguas, pero no canceles nada.",
+      "## Por la mañana, con calma",
+      "El Museo de Bellas Artes abre los sábados de nueve de la mañana a nueve de la noche. Es un antiguo convento, así que tiene claustros, que son la forma más civilizada de ver llover. Los ciudadanos de la Unión Europea entran gratis si lo acreditan; los demás pagan 1,50 euros, menos que un café con prisa.",
+      "Si te pilla junto a la Catedral, el Archivo de Indias está a unos pasos, no cuesta nada y cierra a las cinco. Es un buen refugio para quien dice que no tiene tiempo de museos.",
+      "## Por la tarde, al otro lado del río",
+      "En CaixaForum está «Los mundos de Alicia», sobre lo que el libro de Lewis Carroll ha hecho con la moda, el cine y el teatro. Cuesta seis euros, los menores de 16 no pagan y sigue hasta el 4 de abril. Muy cerca, el Centro Andaluz de Arte Contemporáneo ocupa el monasterio de la Cartuja y los sábados es gratis.",
+      "Para la noche hay función de «El otro lado de la cama» en el Cartuja Center, a las 17:30 y a las 20:30. No hemos podido comprobar si quedan entradas.",
+      "## El motivo para mojarse",
+      "A las seis de la tarde sale de la parroquia de Santa Ana el Heraldo Real de Triana, el emisario que se adelanta a los Reyes. Este año lo encarna Salvador Perales. Pasa por San Jacinto, el Altozano, la calle Castilla y la Ronda de Triana, y termina hacia las nueve. No hemos encontrado ningún aviso de cambio por el tiempo, así que mira las redes de la organización antes de cruzar el puente.",
+      "Si chispea, el Centro Cerámica Triana, en la calle Callao, abre hasta las ocho, con último acceso a las siete. Es gratis para los sevillanos y cuesta 2,10 euros para el resto.",
+      "## Lo que viene",
+      "Mañana la probabilidad baja al 20% y el lunes, al 5%. Para el martes, día de Cabalgata, no se esperan lluvias y se habla de 23 grados. Son previsiones y pueden cambiar. Pero, de momento, los Reyes vienen secos.",
+      "Los horarios salen de las guías que citamos abajo. Son días de fiesta: confírmalos en la web de cada sitio antes de salir."
+     ],
+     "en": [
+      "Seville has a protocol for heat: shutters down, long siesta, out again at nine. Nobody ever wrote one for rain. A few drops fall and the whole city stops in its doorways, staring at the sky as if someone had broken a contract.",
+      "It may happen today. Spain’s weather agency, quoted by a local paper on Thursday, gave a 55% chance of rain from midday, with a high of 19°C. Another forecast we checked early this morning says 25%. In other words: take the umbrella, cancel nothing.",
+      "## Morning, slowly",
+      "The Fine Arts Museum opens from 9am to 9pm on Saturdays. It lives in a former convent, which means cloisters, and there is no more civilised way to watch rain. EU citizens get in free with ID. Everyone else pays €1.50.",
+      "If you’re caught near the Cathedral, the Archive of the Indies is a few steps away. It keeps the paperwork of Spain’s empire in the Americas, it’s free, and it closes at 5pm.",
+      "## Afternoon, across the river",
+      "CaixaForum has a show on Alice in Wonderland and what Lewis Carroll’s book did to fashion, film and theatre. It costs €6, under-16s go free, and it runs until 4 April. Close by, the CAAC contemporary art centre occupies an old Carthusian monastery. On Saturdays it’s free.",
+      "## The reason to get wet",
+      "In Spain the presents come from the Three Kings, on the night of 5 January. They send heralds ahead to collect the children’s letters, and Triana, the old potters’ quarter over the bridge, has its own. He leaves the church of Santa Ana at 6pm, passes Calle San Jacinto, Plaza del Altozano and Calle Castilla, and finishes around 9pm. We found no notice of changes because of the weather, but check before you cross.",
+      "If it does start to drizzle, the Triana ceramics museum on Calle Callao is open until 8pm, last entry at 7pm. It costs €2.10.",
+      "## What’s next",
+      "Tomorrow the chance of rain drops to 20%, and on Monday to 5%. Tuesday is the big parade, and the forecast is dry, with up to 23°C. Forecasts change. For now, though, the Kings are expected to arrive with dry robes.",
+      "Opening hours come from the guides listed below. This is a holiday week, so check each venue’s website before setting out."
+     ]
+    },
+    "sources": [
+     {
+      "name": "Sevilla Actualidad: previsión del fin de semana",
+      "url": "https://www.sevillaactualidad.com/sevilla/603402-sevilla-afronta-el-primer-fin-de-semana-de-2027-con-prevision-de-lluvias/"
+     },
+     {
+      "name": "Infobae: el tiempo en Sevilla el 2 de enero",
+      "url": "https://www.infobae.com/espana/2027/01/02/clima-en-sevilla-temperatura-y-probabilidad-de-lluvia-para-este-sabado-2-de-enero/"
+     },
+     {
+      "name": "Secretos de Sevilla: museos, horarios y precios",
+      "url": "https://secretosdesevilla.com/museos-gratis-en-sevilla-horarios/"
+     },
+     {
+      "name": "OnSevilla: Los mundos de Alicia",
+      "url": "https://onsevilla.com/mundos-alicia-caixaforum-sevilla-2026-2027"
+     },
+     {
+      "name": "Secretos de Sevilla: agenda de enero",
+      "url": "https://secretosdesevilla.com/que-hacer-en-sevilla-enero-2027/"
+     },
+     {
+      "name": "Sevilla Actualidad: Heraldo Real de Triana",
+      "url": "https://www.sevillaactualidad.com/sevilla/603426-heraldo-real-de-triana-2027-horario-y-recorrido/"
+     },
+     {
+      "name": "Cofradías TV: heraldos y carteros reales",
+      "url": "https://cofradiastv.com/heraldos-carteros-reales-sevilla-2027-horarios-recorridos"
+     }
+    ],
+    "ig": {
+     "h": "Por si hoy llueve",
+     "p": "Museos casi gratis, Alicia en la Cartuja y un heraldo que sale a las seis en Triana.",
+     "en": "A rainy-day plan for Seville.",
+     "caption": "Sevilla tiene un protocolo para el calor. Para la lluvia, no: caen cuatro gotas y nos quedamos en el portal mirando al cielo.\n\nHoy puede pasar: las previsiones van del 25 al 55%. Planes con techo: Bellas Artes, de 9:00 a 21:00 (gratis para ciudadanos de la UE; el resto, 1,50 €). Archivo de Indias, hasta las 17:00, gratis. CaixaForum, con la exposición de Alicia, 6 €. Y el CAAC, gratis los sábados hasta las 20:00.\n\nY un motivo para mojarse: a las 18:00 sale de Santa Ana el Heraldo Real de Triana. Confirma antes si el cielo se pone serio.\n\n🇬🇧 Rain is possible today. Fine Arts Museum until 9pm (€1.50, free for EU citizens), Archive of the Indies until 5pm (free), Alice in Wonderland at CaixaForum (€6). At 6pm, Triana’s Royal Herald leaves Santa Ana church.\n\n📷 Andreas Jaffke, CC BY-SA 4.0. Foto de archivo\n\n#Sevilla #PlanesSevilla #Triana #MuseosSevilla #SevibeMagazine"
+    },
+    "x": "Sevilla tiene protocolo para el calor, pero no para la lluvia. Por si cae hoy: Bellas Artes hasta las 21:00, Archivo de Indias gratis hasta las 17:00 y el CAAC, gratis los sábados. Y a las 18:00, Heraldo en Triana, con paraguas."
+   },
+   {
+    "id": "2027-01-02-ultimas-noches-luces",
+    "cat": "sociedad",
+    "hora": "11:00",
+    "photo": "navidad-plaza-san-francisco",
+    "min": 3,
+    "title": {
+     "es": "Quedan cuatro noches de luz",
+     "en": "Four nights of light left"
+    },
+    "dek": {
+     "es": "El martes se apagan nueve millones de bombillas. Antes de irse, unas cuantas estrellas del centro han abierto una conversación que no estaba en el presupuesto: de qué color es Baltasar.",
+     "en": "On Tuesday nine million bulbs go dark. Before they do, a few stars in the old town have started a conversation nobody budgeted for: what colour is Balthazar?"
+    },
+    "facts": {
+     "title": {
+      "es": "Las luces, hasta el día 5",
+      "en": "The lights, until the 5th"
+     },
+     "rows": [
+      [
+       {
+        "es": "Encendido",
+        "en": "Hours"
+       },
+       {
+        "es": "De 18:30 a 1:00, hasta el martes 5 incluido",
+        "en": "6.30pm to 1am, up to and including Tuesday 5 January"
+       }
+      ],
+      [
+       {
+        "es": "Mapping en la plaza de San Francisco",
+        "en": "Light show, Plaza de San Francisco"
+       },
+       {
+        "es": "18:30, 19:15, 20:00, 20:40, 21:30 y 22:15. Quince minutos. Gratis",
+        "en": "6.30, 7.15, 8, 8.40, 9.30 and 10.15pm. Fifteen minutes. Free"
+       }
+      ],
+      [
+       {
+        "es": "Tamaño",
+        "en": "Size"
+       },
+       {
+        "es": "316 calles y plazas; más de 9,2 millones de luces LED",
+        "en": "316 streets and squares; over 9.2 million LEDs"
+       }
+      ],
+      [
+       {
+        "es": "Coste",
+        "en": "Cost"
+       },
+       {
+        "es": "2.128.040 €",
+        "en": "€2,128,040"
+       }
+      ]
+     ]
+    },
+    "body": {
+     "es": [
+      "Nadie mira las luces de Navidad el 2 de enero. En noviembre se va a verlas; ahora solo se pasa por debajo, con bolsas. Es un error de cálculo: quedan cuatro noches, contando la de hoy.",
+      "El alumbrado se enciende a las seis y media de la tarde y se apaga a la una, hasta el martes 5 incluido. Este año ocupa 316 calles y plazas, doce más que el anterior, con más de 9,2 millones de luces LED y un presupuesto de 2.128.040 euros.",
+      "## La estrella de la que se habla",
+      "Lo inesperado está en varias estrellas del Casco Antiguo que llevan dentro a los tres Reyes. Los tres tienen la piel clara. También Baltasar. 101TV contaba el miércoles que la imagen ha dividido opiniones en las redes.",
+      "Hay quien echa de menos el rasgo por el que cualquier niño de aquí reconoce a ese rey, y ve poco fiel el adorno. En el otro lado de la balanza está el texto: el Evangelio de Mateo no dice cuántos eran los Magos, ni cómo se llamaban, ni qué aspecto tenían. El Baltasar negro aparece en el arte europeo en el siglo XV y de ahí pasó a los belenes.",
+      "No hemos encontrado una explicación del Ayuntamiento ni de la empresa que hizo los adornos.",
+      "## Qué ver antes del martes",
+      "En la avenida de la Constitución hay 32 Giraldillos luminosos de seis metros y medio. Junto al palacio de San Telmo, un belén de luz con quince figuras, la mayor de nueve metros. Y en la plaza de San Francisco, la fachada del Ayuntamiento cuenta su propia historia en seis pases al día.",
+      "El miércoles, la calle volverá a tener farolas normales. Conviene despedirse mirando hacia arriba. Y, ya puestos, con opinión."
+     ],
+     "en": [
+      "Nobody looks at Christmas lights on 2 January. In November people travel to see them; by now they just walk underneath, carrying bags. That’s a mistake, because there are only four nights left, including this one.",
+      "Christmas in Spain doesn’t end until the Three Kings have been. So the lights stay up until Tuesday 5 January, from 6.30pm to 1am. They cover 316 streets and squares, with more than 9.2 million LEDs, at a cost of €2,128,040.",
+      "## The star everyone is discussing",
+      "The surprise is in a handful of glowing stars in the old town with the Three Kings inside. All three have pale skin, including Balthazar. Local broadcaster 101TV reported on Wednesday that social media is split.",
+      "In Spain, Balthazar is the black king. It’s how every child picks him out, so some people find the decoration unfaithful to the tradition. On the other hand, the Gospel of Matthew never says how many wise men there were, what they were called or what they looked like. A black Balthazar appears in European art in the 15th century, and nativity scenes took it from there.",
+      "We found no explanation from City Hall or from the company that made the decorations.",
+      "## See these before Tuesday",
+      "On Avenida de la Constitución there are 32 glowing copies of the Giraldillo, the figure that turns with the wind on top of the Cathedral tower. Each is 6.5 metres tall. By the San Telmo palace stands a nativity scene made of light, its biggest figure nine metres high. And in Plaza de San Francisco, City Hall’s own façade tells its history in six free shows a night.",
+      "On Wednesday the streets go back to ordinary lampposts. Look up while you can."
+     ]
+    },
+    "sources": [
+     {
+      "name": "101TV: el Baltasar de las luces",
+      "url": "https://www.101tv.es/sevilla/polemica-por-el-baltasar-blanco-de-las-luces-de-navidad-de-sevilla/"
+     },
+     {
+      "name": "101TV Sevilla: los tres Reyes del alumbrado",
+      "url": "https://101tvsevilla.es/las-luces-de-navidad-de-sevilla-muestran-a-los-tres-reyes-magos-con-piel-clara"
+     },
+     {
+      "name": "Sevilla Buenas Noticias: el alumbrado en cifras",
+      "url": "https://sevillabuenasnoticias.com/sevilla-encendera-la-navidad-este-viernes-con-mas-de-92-millones-de-luces/"
+     },
+     {
+      "name": "Sevilla Info: horarios de luces y mapping",
+      "url": "https://www.sevillainfo.es/navidad-sevilla-2026-espectaculos-horarios-ayuntamiento/"
+     }
+    ],
+    "ig": {
+     "h": "Quedan cuatro noches de luz",
+     "p": "Se apagan el martes. Y unas estrellas del centro han abierto un debate: el color de Baltasar.",
+     "en": "Seville’s lights go out on Tuesday.",
+     "pos": "35% 72%",
+     "caption": "Nadie mira las luces de Navidad el 2 de enero. Error: quedan cuatro noches, contando la de hoy.\n\nSe encienden de 18:30 a 1:00 hasta el martes 5. El mapping de la plaza de San Francisco tiene seis pases, a las 18:30, 19:15, 20:00, 20:40, 21:30 y 22:15. Gratis.\n\nY hay debate. En varias estrellas del centro, los tres Reyes tienen la piel clara, también Baltasar. Unos echan de menos la tradición; otros recuerdan que el Evangelio no describe a ninguno. No hemos encontrado una explicación del Ayuntamiento. ¿Tú qué dices?\n\n🇬🇧 Four nights left to see Seville’s Christmas lights: 6.30pm to 1am, until Tuesday 5 January. Free light shows on City Hall from 6.30pm.\n\n📷 CarlosVdeHabsburgo, CC BY-SA 4.0. La plaza en 2019. Foto de archivo\n\n#Sevilla #NavidadSevilla #LucesDeNavidad #ReyesMagos #SevibeMagazine"
+    },
+    "x": "Las luces de Sevilla se apagan el martes: quedan cuatro noches, de 18:30 a 1:00. Se van con debate, porque en varias estrellas del centro Baltasar tiene la piel clara. El Evangelio no aclara nada. El Ayuntamiento, que sepamos, tampoco."
+   },
+   {
+    "id": "2027-01-02-bar-gonzalo-reabre",
+    "cat": "gastronomia",
+    "hora": "13:00",
+    "photo": "giralda-noche",
+    "min": 3,
+    "title": {
+     "es": "La ventana de los calamares",
+     "en": "The squid sandwich window"
+    },
+    "dek": {
+     "es": "Frente a la Catedral ha vuelto un bar de 1920. Traía una carta larga, una barra en L y una deuda pendiente con la Semana Santa: un bocadillo.",
+     "en": "A bar from 1920 has reopened opposite the Cathedral. It comes with a long menu, an L-shaped counter and one old debt to settle: a sandwich."
+    },
+    "facts": {
+     "title": {
+      "es": "Bar Gonzalo",
+      "en": "Bar Gonzalo"
+     },
+     "rows": [
+      [
+       {
+        "es": "Dónde",
+        "en": "Where"
+       },
+       {
+        "es": "Calle Alemanes, 17",
+        "en": "Calle Alemanes, 17"
+       }
+      ],
+      [
+       {
+        "es": "Cuándo",
+        "en": "When"
+       },
+       {
+        "es": "Todos los días, de mediodía a noche, con la cocina abierta",
+        "en": "Daily, midday to night, kitchen open throughout"
+       }
+      ],
+      [
+       {
+        "es": "Tapas",
+        "en": "Tapas"
+       },
+       {
+        "es": "La mayoría, de 5,50 a 8 €",
+        "en": "Mostly €5.50 to €8"
+       }
+      ],
+      [
+       {
+        "es": "Montadito de calamares con alioli",
+        "en": "Small squid and alioli roll"
+       },
+       {
+        "es": "6 €",
+        "en": "€6"
+       }
+      ],
+      [
+       {
+        "es": "Reservas",
+        "en": "Booking"
+       },
+       {
+        "es": "Solo en la planta de arriba",
+        "en": "Upstairs only"
+       }
+      ]
+     ]
+    },
+    "body": {
+     "es": [
+      "Hay bares que se recuerdan por un cocinero y bares que se recuerdan por un santo. El Gonzalo se recuerda por una ventana. En Semana Santa, por ese hueco lateral salían bocadillos de calamares con alioli para gente que no podía perder el sitio ni quería perder la cena.",
+      "Lo abrió Gonzalo Sánchez Díaz en 1920, en la calle Alemanes, con la Catedral delante. El lunes volvió a abrir, después de unos seis meses de obra, en manos de Oleilú, el grupo del hostelero Curro del Río, que ya tiene otros tres locales en el centro.",
+      "## Lo que se ha quedado",
+      "La reforma, del arquitecto Fran Díaz, ha intentado no borrar nada importante: azulejos hasta media pared, barra larga en forma de L y mesas bajo los soportales. Una catedral gótica es mucha vista para el precio de una tapa.",
+      "## Qué se come",
+      "Cocina de la que no hace falta que te expliquen. Ensaladilla y papas aliñás a 5,50 euros, pavías de bacalao a 6, y guisos como la carne con tomate, la carrillada o el solomillo al whisky a 7,50 la tapa. Los arroces, de 21 a 23 euros por persona, solo se sirven en la terraza. Los precios los publicó De Tapas con Chencho el miércoles.",
+      "Abajo no se reserva. Arriba sí, pero solo hay medias y raciones.",
+      "## ¿Y el bocadillo?",
+      "El grupo ha dicho que lo recuperará. Mientras tanto, la carta tiene un montadito de calamares con alioli por seis euros, que es como ver el tráiler. El Domingo de Ramos de 2027 cae el 21 de marzo. Ahí sabremos si la ventana cumple.",
+      "No hemos comido allí y esto no es publicidad. Y ve con calma: un bar de 106 años no tiene prisa."
+     ],
+     "en": [
+      "Some bars are remembered for a cook. Bar Gonzalo is remembered for a window. During Holy Week, when processions fill the streets until dawn, fried squid rolls with garlic mayonnaise came out through that side hatch, to people who couldn’t give up their spot and didn’t want to give up dinner.",
+      "Gonzalo Sánchez Díaz opened it in 1920 on Calle Alemanes, directly opposite the Cathedral. On Monday it reopened after about six months of building work, now run by Oleilú, a local group with three other places in the centre.",
+      "## What stayed",
+      "The architect, Fran Díaz, tried to keep the old look: tiles halfway up the walls, a long L-shaped counter, tables under the arcade. A Gothic cathedral is a lot of view for the price of a tapa.",
+      "## What to order",
+      "This is the Andalusian canon. Ensaladilla is the local potato salad (€5.50). Pavías are batons of battered salt cod (€6). Solomillo al whisky is pork loin in a garlicky whisky sauce, a Seville classic (€7.50). Rice dishes cost €21 to €23 a head and are served only on the terrace. A food blog published those prices on Wednesday.",
+      "Downstairs there are no bookings. Upstairs you can book, but there are no tapas, only larger plates.",
+      "## And the sandwich?",
+      "The owners say it will return. For now there’s a small squid and alioli roll for €6: think of it as the trailer. Holy Week starts on 21 March, and that’s when we’ll see about the window.",
+      "We haven’t eaten there, and nobody paid for this."
+     ]
+    },
+    "sources": [
+     {
+      "name": "Cosas de Comé Sevilla: reabre el Bar Gonzalo",
+      "url": "https://sevilla.cosasdecome.es/reabre-el-centenario-bar-gonzalo-ahora-regentado-por-el-grupo-oleilu/"
+     },
+     {
+      "name": "De Tapas con Chencho: carta y precios",
+      "url": "https://www.detapasconchencho.es/antiguo-bar-gonzalo/"
+     },
+     {
+      "name": "Cosas de Comé Sevilla: ficha del Bar Gonzalo",
+      "url": "https://sevilla.cosasdecome.es/establecimiento/bar-gonzalo-2/"
+     }
+    ],
+    "ig": {
+     "h": "La ventana de los calamares",
+     "p": "Vuelve el Bar Gonzalo, de 1920, frente a la Catedral. Falta su bocadillo de Semana Santa.",
+     "en": "A 1920 bar reopens by the Cathedral.",
+     "pos": "6% 40%",
+     "caption": "Al Bar Gonzalo no se le recuerda por un cocinero, sino por una ventana: por ahí salían los bocadillos de calamares con alioli en Semana Santa.\n\nAbrió en 1920 frente a la Catedral y el lunes volvió, tras unos seis meses de obra, con el grupo Oleilú. Calle Alemanes, 17, todos los días de mediodía a noche. Ensaladilla, 5,50 €; pavías, 6 €; solomillo al whisky, 7,50 € la tapa. Abajo no se reserva.\n\nEl bocadillo, dicen, volverá. De momento hay montadito de calamares, 6 €. No hemos ido todavía y no es publicidad.\n\n🇬🇧 Bar Gonzalo, open since 1920 opposite the Cathedral, is back. Calle Alemanes, 17, daily from midday. Most tapas €5.50 to €8. Not an ad.\n\n📷 Hispalois, CC BY-SA 4.0. La Catedral y la Giralda, no el bar. Foto de archivo\n\n#TapasSevilla #BarGonzalo #GastronomíaSevilla #Sevilla #SevibeMagazine"
+    },
+    "x": "Vuelve el Bar Gonzalo, abierto en 1920 frente a la Catedral y famoso por una ventana: la de los bocadillos de calamares de Semana Santa. Calle Alemanes, 17. Ensaladilla, 5,50 €. El bocadillo está prometido; hoy hay montadito."
+   },
+   {
+    "id": "2027-01-02-alcazar-de-noche",
+    "cat": "cultura",
+    "hora": "15:00",
+    "photo": "alicatado-alcazar",
+    "min": 3,
+    "title": {
+     "es": "El Alcázar, con la luz apagada",
+     "en": "The Alcázar after dark"
+    },
+    "dek": {
+     "es": "De día se entra en fila y se mira el reloj. De noche, hasta marzo, se entra cada cuarto de hora y suena Bizet. Los sevillanos pagan la mitad.",
+     "en": "By day you queue and keep an eye on the time. By night, until March, they let you in every fifteen minutes and play you Bizet."
+    },
+    "facts": {
+     "title": {
+      "es": "Naturaleza Encendida: Carmen",
+      "en": "Naturaleza Encendida: Carmen"
+     },
+     "rows": [
+      [
+       {
+        "es": "Cuándo",
+        "en": "When"
+       },
+       {
+        "es": "De 19:00 a 22:45, cada 15 minutos. Hasta el 14 de marzo",
+        "en": "7pm to 10.45pm, every 15 minutes. Until 14 March"
+       }
+      ],
+      [
+       {
+        "es": "No abre",
+        "en": "Closed"
+       },
+       {
+        "es": "Los días 5 y 6 de enero",
+        "en": "5 and 6 January"
+       }
+      ],
+      [
+       {
+        "es": "Entrada",
+        "en": "Way in"
+       },
+       {
+        "es": "Patio de Banderas, puerta del Apeadero",
+        "en": "Patio de Banderas, Apeadero gate"
+       }
+      ],
+      [
+       {
+        "es": "Precio",
+        "en": "Price"
+       },
+       {
+        "es": "14 €; reducida, 11 €; prémium, 22 €",
+        "en": "€14; reduced €11; premium €22"
+       }
+      ],
+      [
+       {
+        "es": "Nacidos o residentes en Sevilla capital",
+        "en": "Seville locals"
+       },
+       {
+        "es": "50% de descuento en pases bonificados",
+        "en": "50% off selected slots"
+       }
+      ]
+     ]
+    },
+    "body": {
+     "es": [
+      "Casi todos los sevillanos han estado en el Alcázar. Pregunta cuándo y la respuesta suele ser: en el colegio. El monumento que el mundo entero reserva con semanas es, para quien vive a diez minutos, algo que siempre se puede dejar para otro día.",
+      "Hay una forma de volver que no se parece a aquella excursión. Hasta el 14 de marzo, los jardines se recorren de noche, con luz, agua y música. Se llama Naturaleza Encendida, va por su cuarta edición y este año cuenta «Carmen».",
+      "## Once paradas",
+      "El paseo dura unos 45 minutos y tiene once espacios que siguen los cuatro actos de la ópera: la habanera, la seguidilla, el toreador. Pasa por la galería del Grutesco, el cenador del León y el jardín de los Poetas. La dirección artística es de Felype de Lima.",
+      "Sí, ayer hablábamos de otra Carmen, la que la Sinfónica lleva mañana al Maestranza. La cigarrera tiene una semana ocupada. Una se escucha sentado; la otra, andando y con bufanda.",
+      "## Antes de comprar",
+      "Se entra por el Patio de Banderas entre las siete y las once menos cuarto. Cuesta 14 euros, 11 con tarifa reducida. Los nacidos o residentes en Sevilla capital tienen pases a mitad de precio con el DNI o el certificado de empadronamiento. La provincia, no, y ahí habrá quien tenga algo que decir.",
+      "Hoy puede llover y no hemos encontrado qué ocurre en ese caso: pregúntalo al comprar. El martes y el miércoles no abre.",
+      "Se sale por la Puerta de la Alcoba, a los jardines de Murillo. De noche, sin mochila y sin nadie contando cabezas. Así sí apetece repetir excursión."
+     ],
+     "en": [
+      "Ask people in Seville when they last visited the Alcázar and many will say: at school. The palace the rest of the world books weeks ahead is, if you live ten minutes away, something you can always do another day.",
+      "There’s a second way in. Until 14 March you can walk the gardens at night, lit up and set to music. The show is called Naturaleza Encendida (“nature alight”), this is its fourth year, and the theme is Carmen, the opera Bizet set in this city.",
+      "## Eleven stops",
+      "The walk takes about 45 minutes. Its eleven spaces follow the four acts of the opera, with the habanera, the seguidilla and the toreador song along the way. You pass the Grutesco gallery, the Lion pavilion and the Poets’ garden, all part of the palace’s enormous back yard.",
+      "If you’d rather hear Carmen sitting down, Seville’s symphony orchestra plays some of it at the Teatro de la Maestranza tomorrow and on Monday.",
+      "## Before you book",
+      "You enter through the Patio de Banderas, from 7pm to 10.45pm. Tickets cost €14, or €11 for over-65s, children aged 4 to 14, students and visitors with disabilities. People born or living in the city get half-price slots.",
+      "This is a garden show, not a palace visit: if it’s your first time and you want the tiles and the royal halls, come by day as well.",
+      "Rain is possible tonight, and we couldn’t find the bad-weather policy, so ask when you buy. It’s closed on 5 and 6 January. Bring a coat. Carmen never needed one, but look how that ended."
+     ]
+    },
+    "sources": [
+     {
+      "name": "OnSevilla: fechas, precios y recorrido",
+      "url": "https://onsevilla.com/naturaleza-encendida-alcazar-sevilla-2026-2027"
+     },
+     {
+      "name": "Masescena: la propuesta artística",
+      "url": "https://www.masescena.es/otras-disciplinas/naturaleza-encendida-vuelve-al-real-alcazar-de-sevilla-con-carmen-una-nueva-propuesta-luminica-inspirada-en-la-opera-de-bizet/"
+     },
+     {
+      "name": "Sevilla Info: programación en el Alcázar",
+      "url": "https://www.sevillainfo.es/navidad-sevilla-2026-espectaculos-horarios-ayuntamiento/"
+     }
+    ],
+    "ig": {
+     "h": "El Alcázar, con la luz apagada",
+     "p": "Un paseo de noche por los jardines, con Bizet de fondo. Hasta el 14 de marzo.",
+     "en": "The palace gardens, after dark.",
+     "caption": "¿Cuándo fuiste por última vez al Alcázar? Si la respuesta es «con el colegio», hay otra forma de volver.\n\nHasta el 14 de marzo, los jardines se recorren de noche, con luces y la música de «Carmen». Unos 45 minutos, once paradas. De 19:00 a 22:45, entrada por el Patio de Banderas. 14 €, 11 € la reducida, y pases a mitad de precio para nacidos o residentes en Sevilla capital. No abre el 5 ni el 6 de enero.\n\nHoy puede llover: pregunta al comprar qué pasa en ese caso.\n\n🇬🇧 Walk the Alcázar gardens at night, lit up and set to Bizet’s Carmen. 7pm to 10.45pm until 14 March, €14. Closed 5 and 6 January.\n\n📷 Jl FilpoC, CC BY-SA 4.0. Azulejos del Salón de Embajadores, que no forma parte del paseo. Foto de archivo\n\n#RealAlcázar #Sevilla #Carmen #PlanesSevilla #SevibeMagazine"
+    },
+    "x": "Muchos sevillanos no pisan el Alcázar desde el colegio. Hasta el 14 de marzo sus jardines se recorren de noche, con luces y la Carmen de Bizet. De 19:00 a 22:45, 14 €, y pases a mitad de precio para los de Sevilla capital."
+   },
+   {
+    "id": "2027-01-02-sevilla-entre-naranjos",
+    "cat": "sport",
+    "hora": "19:00",
+    "photo": "naranjas-calle",
+    "min": 3,
+    "title": {
+     "es": "Setecientos entre naranjos",
+     "en": "Seven hundred among the oranges"
+    },
+    "dek": {
+     "es": "El Sevilla empieza el año en Vila-real, una ciudad que se hizo rica con la naranja. Van 700 aficionados y un central de Morón que se ha colado entre los mejores de la Liga.",
+     "en": "Sevilla FC start the year in a town that oranges made rich. With them go 700 fans and a local defender who has slipped into a very exclusive list."
+    },
+    "facts": {
+     "title": {
+      "es": "Villarreal – Sevilla FC",
+      "en": "Villarreal v Sevilla FC"
+     },
+     "rows": [
+      [
+       {
+        "es": "Cuándo",
+        "en": "When"
+       },
+       {
+        "es": "Domingo 3 de enero, 14:00. Jornada 18",
+        "en": "Sunday 3 January, 2pm. Matchday 18"
+       }
+      ],
+      [
+       {
+        "es": "Dónde",
+        "en": "Where"
+       },
+       {
+        "es": "Estadio de la Cerámica, Vila-real (Castellón)",
+        "en": "Estadio de la Cerámica, Vila-real (Castellón)"
+       }
+      ],
+      [
+       {
+        "es": "Cómo verlo",
+        "en": "On TV in Spain"
+       },
+       {
+        "es": "Movistar LaLiga",
+        "en": "Movistar LaLiga"
+       }
+      ],
+      [
+       {
+        "es": "Cómo llegan",
+        "en": "Standings"
+       },
+       {
+        "es": "Sevilla, quinto con 29 puntos. Villarreal, séptimo con 27",
+        "en": "Sevilla fifth on 29 points. Villarreal seventh on 27"
+       }
+      ],
+      [
+       {
+        "es": "Próximo en casa",
+        "en": "Next home game"
+       },
+       {
+        "es": "Celta, lunes 11 de enero, 21:00",
+        "en": "Celta, Monday 11 January, 9pm"
+       }
+      ]
+     ]
+    },
+    "body": {
+     "es": [
+      "En Sevilla la naranja cae al suelo y se esquiva. En Vila-real se plantó, se vendió y se invirtió: el negocio empezó en el siglo XIX y, tras la guerra, con ese dinero se levantaron fábricas de azulejos. Por eso el estadio se llama de la Cerámica. Mañana a las dos juega allí el Sevilla.",
+      "## Los que van",
+      "El Villarreal mandó 700 entradas para la afición visitante, a 30 euros. El plazo para comprarlas llegaba hasta el 30 de diciembre. Sobraron días: se agotaron en poco más de 48 horas. Pasar el primer domingo del año en Castellón no estaba en la lista de propósitos de nadie, y aun así hubo que cerrar la taquilla.",
+      "Ayuda la clasificación. El equipo es quinto, con 29 puntos, dos más que su rival. También ayuda la memoria: la temporada pasada ganó allí 2-3.",
+      "## El de Morón",
+      "Uno de los goles de aquel día fue de Kike Salas. Tiene 24 años, es de Morón y se hizo en la cantera. El portal británico WhoScored, que puntúa con estadísticas, ha publicado su once de la Liga de 2026. Diez son del Real Madrid o del Barcelona. El otro es él.",
+      "No es un premio oficial, sino una hoja de cálculo. Pero las hojas de cálculo no son de Nervión, y eso da más gusto. Esta temporada ha sido titular en los quince partidos de Liga que ha jugado el central, con dos goles.",
+      "Mañana faltará Lucien Agoumé, sancionado con cinco amarillas.",
+      "## Para los que se quedan",
+      "El partido lo da Movistar LaLiga. A las dos, hora de aperitivo largo. El Sánchez-Pizjuán no abre hasta el lunes 11, contra el Celta. Antes, el jueves 7, hay Copa en Tenerife. Mucho viaje para un equipo que acaba de deshacer la maleta."
+     ],
+     "en": [
+      "In Seville, oranges fall on the pavement and people step around them: they’re the bitter kind. In Vila-real, near the east coast, they planted them, sold them and got rich. The trade took off in the 19th century, and after the Civil War the money helped build tile factories. That’s why the local stadium is called La Cerámica. Sevilla FC play there tomorrow at 2pm.",
+      "## The travellers",
+      "Villarreal sent 700 tickets for visiting fans, at €30 each. They had until 30 December to buy them. They needed little more than 48 hours. Nobody’s New Year resolutions include a Sunday in Castellón, and yet they sold out.",
+      "It helps that Sevilla are fifth in the league, two points ahead of tomorrow’s hosts, and that they won there 3-2 last season.",
+      "## The local boy",
+      "One of the goals that day came from Kike Salas, a 24-year-old centre-back from Morón, a town in Seville province, who came up through the club’s academy. WhoScored, a British site that rates players on statistics, has just published its best eleven in the Spanish league for 2026. Ten play for Real Madrid or Barcelona. The other one is him.",
+      "It isn’t an official award, just a spreadsheet. But a spreadsheet has no favourite team, which makes it sweeter.",
+      "## If you’re staying put",
+      "The match is on Movistar LaLiga, so look for a bar with the channel. Seville’s other big club, Real Betis, play at home on Monday at 9pm against Alavés. Sevilla are back at their own ground, the Sánchez-Pizjuán, on Monday 11 January against Celta."
+     ]
+    },
+    "sources": [
+     {
+      "name": "Dorsal 16: horario, televisión y clasificación",
+      "url": "https://www.dorsal16.com/cuando-vuelve-a-jugar-sevilla-fc-villarreal-3-enero-2027-horario-tv/"
+     },
+     {
+      "name": "Muchodeporte: las 700 entradas",
+      "url": "https://www.muchodeporte.com/sevilla-fc/el-sevilla-comienza-2027-con-una-nueva-marea-blanquirroja-en-la-ceramica"
+     },
+     {
+      "name": "Sevilla FC: entradas agotadas",
+      "url": "https://sevillafc.es/actualidad/noticias/agotadas-entradas-villarreal-sevilla-enero-2027"
+     },
+     {
+      "name": "Dorsal 16: Kike Salas en el once de 2026",
+      "url": "https://www.dorsal16.com/kike-salas-sevilla-fc-once-ideal-laliga-2026/"
+     },
+     {
+      "name": "Wikipedia: economía de Vila-real",
+      "url": "https://en.wikipedia.org/wiki/Vilarreal"
+     }
+    ],
+    "ig": {
+     "h": "Setecientos entre naranjos",
+     "p": "El Sevilla abre el año en Vila-real. La afición agotó sus entradas en unas 48 horas.",
+     "en": "Sevilla FC start 2027 in orange country.",
+     "caption": "Aquí la naranja cae al suelo y se esquiva. En Vila-real se vendió, y con ese dinero se levantaron fábricas de azulejos. Por eso el estadio se llama de la Cerámica.\n\nAllí empieza el año el Sevilla FC: domingo 3, a las 14:00, en Movistar LaLiga. Van 700 aficionados. Las entradas, a 30 €, volaron en poco más de 48 horas.\n\nY va Kike Salas, de Morón, en el once de la Liga de 2026 que hace WhoScored con estadísticas. Los otros diez son del Madrid o del Barça.\n\n🇬🇧 Sevilla FC open 2027 away at Villarreal, Sunday at 2pm. All 700 away tickets went in about 48 hours.\n\n📷 Javier Leiva, CC BY 2.0. Naranjas en una calle de Sevilla, 2012. Foto de archivo\n\n#SevillaFC #Villarreal #LaLiga #KikeSalas #SevibeMagazine"
+    },
+    "x": "El Sevilla empieza el año mañana a las 14:00 en Vila-real. Van 700 aficionados: las entradas duraron unas 48 horas. Y va Kike Salas, de Morón, en el once de 2026 de WhoScored. Los otros diez, del Madrid o del Barça."
+   }
+  ]
+ },
+ {
   "date": "2027-01-01",
   "lead": "sociedad",
   "stories": [

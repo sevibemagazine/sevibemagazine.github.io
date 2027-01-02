@@ -1,6 +1,18 @@
 [
  {
   "date": "2027-01-02",
+  "name": {
+   "es": "Heraldo Real de Triana",
+   "en": "Triana’s Royal Herald"
+  },
+  "info": {
+   "es": "Sale de la parroquia de Santa Ana a las 18:00",
+   "en": "Leaves Santa Ana church at 6pm"
+  },
+  "url": "https://www.sevillaactualidad.com/sevilla/603426-heraldo-real-de-triana-2027-horario-y-recorrido/"
+ },
+ {
+  "date": "2027-01-02",
   "end": "2027-01-04",
   "name": {
    "es": "Los Reyes del Real Alcázar",
@@ -32,10 +44,10 @@
    "en": "Navigalia"
   },
   "info": {
-   "es": "Muelle de la Sal, 2 €. Hoy, día 1, no hay función",
-   "en": "Muelle de la Sal, €2. Closed on 1 January"
+   "es": "Muelle de la Sal. 18:45, 19:40, 20:35 y 21:30. 2 €",
+   "en": "Muelle de la Sal. 6.45, 7.40, 8.35 and 9.30pm. €2"
   },
-  "url": "https://www.visitarsevilla.com/visitar-sevilla-en-navidad/"
+  "url": "https://www.sevillainfo.es/navidad-sevilla-2026-espectaculos-horarios-ayuntamiento/"
  },
  {
   "date": "2027-01-04",
@@ -84,18 +96,6 @@
    "en": "Leaves Avenida de María Luisa at 4pm"
   },
   "url": "https://www.sevilladeturismo.com/navidad-en-sevilla/planes-para-navidad"
- },
- {
-  "end": "2027-01-05",
-  "name": {
-   "es": "Belén de la Fundación Cajasol",
-   "en": "Nativity scene at Fundación Cajasol"
-  },
-  "info": {
-   "es": "Plaza de San Francisco, 1. 11:00 a 21:00; el 5, hasta las 14:00. Cierra el 1. Gratis",
-   "en": "Plaza de San Francisco, 1. 11am to 9pm; until 2pm on the 5th. Closed 1 Jan. Free"
-  },
-  "url": "https://www.andaluciainformacion.es/sevilla/belenes-sevilla-2026-ruta-horarios/202612261024263573333.html"
  },
  {
   "date": "2027-01-08",
@@ -161,15 +161,15 @@
   "url": "https://onsevilla.com/simof-2027-sevilla-semana-internacional-moda-flamenca"
  },
  {
-  "date": "2027-01-20",
+  "end": "2027-03-14",
   "name": {
-   "es": "Real Betis – Arsenal",
-   "en": "Real Betis v Arsenal"
+   "es": "Naturaleza Encendida: Carmen",
+   "en": "Naturaleza Encendida: Carmen"
   },
   "info": {
-   "es": "Champions en el estadio de La Cartuja, 21:00",
-   "en": "Champions League at La Cartuja stadium, 9pm"
+   "es": "Jardines del Alcázar, de 19:00 a 22:45. Cierra el 5 y el 6. 14 €",
+   "en": "Alcázar gardens, 7pm to 10.45pm. Closed 5 and 6 Jan. €14"
   },
-  "url": "https://mundobetis.com/2026/12/16/el-betis-puede-disputar-nueve-partidos-en-28-dias-en-enero/"
+  "url": "https://onsevilla.com/naturaleza-encendida-alcazar-sevilla-2026-2027"
  }
 ]
